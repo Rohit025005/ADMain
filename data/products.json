@@ -1,0 +1,426 @@
+{
+  "categories": [
+    {
+      "id": "turbine-flowmeter",
+      "name": "Turbine / Paddle Wheel Flowmeters",
+      "slug": "turbine-flowmeter",
+      "description": "Compact electromechanical pulse sensor for clear liquids",
+      "products": [
+        {
+          "id": "ad200",
+          "name": "AD 200 Series Paddle Wheel Flowmeter",
+          "slug": "turbine-flowmeter-ad200",
+          "category": "Turbine / Paddle Wheel Flowmeters",
+          "categorySlug": "turbine-flowmeter",
+          "shortDescription": "Compact flow sensor with ±2% accuracy for clear liquids",
+          "fullDescription": "Accurate Devices present AD 200 Series of Paddle Wheel Turbine Flowmeter, which is a combination of electromechanical pulse sensor generating frequency and signal proportional to the flow.",
+          "image": "/images/products/turbine-ad200.jpg",
+          "gallery": ["/images/products/ad200-1.jpg", "/images/products/ad200-2.jpg"],
+          "datasheet": "/pdfs/ad200-datasheet.pdf",
+          "specs": [
+            { "label": "Flow Range", "value": "0.2 - 1260 m³/hr" },
+            { "label": "Flow Velocity", "value": "0.5 - 5 m/sec" },
+            { "label": "Accuracy", "value": "±2% FSD" },
+            { "label": "Pipe Sizes", "value": "15NB to 300NB" },
+            { "label": "Body Material", "value": "PP / SS304 / SS316" },
+            { "label": "Max Temperature", "value": "PP: 60°C | SS: 100°C" },
+            { "label": "Max Pressure", "value": "PP: 10 kg/cm² | SS: 20 kg/cm²" },
+            { "label": "Output Signal", "value": "Square wave 5-12V, NPN open collector" },
+            { "label": "Power Supply", "value": "12-24V DC / 230V AC" },
+            { "label": "Protection", "value": "IP65" }
+          ],
+          "pipeRange": [
+            { "size": "15", "minFlow": 0.2, "maxFlow": 2.0, "unit": "m³/hr" },
+            { "size": "25", "minFlow": 0.8, "maxFlow": 8.0, "unit": "m³/hr" },
+            { "size": "40", "minFlow": 1.9, "maxFlow": 19, "unit": "m³/hr" },
+            { "size": "50", "minFlow": 3.5, "maxFlow": 35, "unit": "m³/hr" },
+            { "size": "65", "minFlow": 5.8, "maxFlow": 58, "unit": "m³/hr" },
+            { "size": "80", "minFlow": 7.5, "maxFlow": 75, "unit": "m³/hr" },
+            { "size": "100", "minFlow": 14, "maxFlow": 140, "unit": "m³/hr" },
+            { "size": "125", "minFlow": 22, "maxFlow": 220, "unit": "m³/hr" },
+            { "size": "150", "minFlow": 31, "maxFlow": 310, "unit": "m³/hr" },
+            { "size": "200", "minFlow": 56, "maxFlow": 560, "unit": "m³/hr" },
+            { "size": "250", "minFlow": 87, "maxFlow": 870, "unit": "m³/hr" },
+            { "size": "300", "minFlow": 126, "maxFlow": 1260, "unit": "m³/hr" }
+          ],
+          "customizableFields": [
+            {
+              "key": "pipeSize",
+              "label": "Pipe Size (NB)",
+              "type": "select",
+              "options": ["15", "25", "40", "50", "65", "80", "100", "125", "150", "200", "250", "300"],
+              "required": true,
+              "unit": "NB"
+            },
+            {
+              "key": "bodyMaterial",
+              "label": "Body Material",
+              "type": "select",
+              "options": ["PP", "SS304", "SS316"],
+              "required": true
+            },
+            {
+              "key": "outputSignal",
+              "label": "Output Signal",
+              "type": "select",
+              "options": ["Square Wave", "4-20mA", "0-10V", "RS485"],
+              "required": true
+            },
+            {
+              "key": "mountingType",
+              "label": "Mounting Type",
+              "type": "select",
+              "options": ["Field", "Panel"],
+              "required": true
+            },
+            {
+              "key": "cableLength",
+              "label": "Cable Length",
+              "type": "select",
+              "options": ["3m", "5m", "10m", "Custom"],
+              "required": false
+            }
+          ],
+          "applications": [
+            "RO/DM Water Treatment",
+            "Potable Water Measurement",
+            "Oil Flow Monitoring",
+            "Clear Liquid Processing",
+            "Chemical Dosing"
+          ],
+          "installations": [
+            "PVC Tee Fitting - Flanged",
+            "PVC Tee Fitting - Solventable End",
+            "SS Tee Fitting - Welded Flange",
+            "Tee Fitting with Stub End"
+          ],
+          "quoteType": "both",
+          "featured": true,
+          "inStock": true,
+          "leadTime": "7-10 business days",
+          "warranty": "12 months"
+        },
+        {
+          "id": "ad300",
+          "name": "AD 300 Series Turbine Flowmeter",
+          "slug": "turbine-flowmeter-ad300",
+          "category": "Turbine / Paddle Wheel Flowmeters",
+          "categorySlug": "turbine-flowmeter",
+          "shortDescription": "Advanced turbine meter with ±1% accuracy and RS485 communication",
+          "fullDescription": "AD 300 Series offers higher accuracy (±1% FSD) with advanced communication options including RS232 and RS485 for integration with PLC and SCADA systems.",
+          "image": "/images/products/turbine-ad300.jpg",
+          "specs": [
+            { "label": "Flow Range", "value": "0.2 - 1260 m³/hr" },
+            { "label": "Accuracy", "value": "±1% FSD" },
+            { "label": "Pipe Sizes", "value": "15NB to 300NB" },
+            { "label": "Body Material", "value": "SS304 / SS316" },
+            { "label": "Max Temperature", "value": "100°C" },
+            { "label": "Output Signal", "value": "4-20mA, RS232, RS485" },
+            { "label": "Protection", "value": "IP65" },
+            { "label": "Display", "value": "16×2 Backlit LCD" }
+          ],
+          "quoteType": "both",
+          "featured": true,
+          "inStock": true,
+          "leadTime": "10-14 business days",
+          "warranty": "12 months"
+        }
+      ]
+    },
+    {
+      "id": "electromagnetic-flowmeter",
+      "name": "Electromagnetic Flowmeters",
+      "slug": "electromagnetic-flowmeter",
+      "description": "For conductive liquids — STP, ETP, slurry, milk, acid, raw water",
+      "products": [
+        {
+          "id": "emf-series",
+          "name": "Electromagnetic Flowmeter",
+          "slug": "electromagnetic-flowmeter",
+          "category": "Electromagnetic Flowmeters",
+          "categorySlug": "electromagnetic-flowmeter",
+          "shortDescription": "Most advanced electromagnetic flowmeter for conductive liquids",
+          "fullDescription": "Most advanced Electromagnetic Flowmeter suitable for wide range of pressure and temperature and different applications in water treatment and measurement. Effective velocity 0.3 to 12 m/sec.",
+          "image": "/images/products/electromagnetic.jpg",
+          "specs": [
+            { "label": "Flow Range", "value": "0.3 to 12 m/sec" },
+            { "label": "Line Size", "value": "15mm to 300mm" },
+            { "label": "Accuracy", "value": "±0.5% Full Scale" },
+            { "label": "Temperature", "value": "Rubber: -60°C / PTFE: -120°C" },
+            { "label": "Flow Tube", "value": "SS 304" },
+            { "label": "Electrode", "value": "SS 316L" },
+            { "label": "Power Supply", "value": "110V AC / 230V AC" },
+            { "label": "Output", "value": "4-20mA, RS485, RS232" },
+            { "label": "Pipe Installation", "value": "Flange ANSI 150" }
+          ],
+          "applications": [
+            "STP (Sewage Treatment Plant)",
+            "ETP (Effluent Treatment Plant)",
+            "Slurry Measurement",
+            "Milk & Dairy",
+            "Acid Transfer",
+            "Raw Water Measurement"
+          ],
+          "quoteType": "custom",
+          "featured": true,
+          "inStock": true,
+          "leadTime": "14-21 business days",
+          "warranty": "12 months"
+        }
+      ]
+    },
+    {
+      "id": "pd-meter",
+      "name": "Positive Displacement Meters",
+      "slug": "positive-displacement-meter",
+      "description": "Oval gear sensor for oil, diesel, petrol and petroleum products",
+      "products": [
+        {
+          "id": "pd-oval-gear",
+          "name": "Positive Displacement Oval Gear Meter",
+          "slug": "positive-displacement-meter",
+          "category": "Positive Displacement Meters",
+          "categorySlug": "positive-displacement-meter",
+          "shortDescription": "High accuracy volumetric meter for petroleum products",
+          "fullDescription": "Positive Displacement Oval Gear Sensor with a pair of oval gear rotors. Fixed volume liquid is displaced with each rotation. Suitable for clear liquids including petroleum products.",
+          "image": "/images/products/pd-meter.jpg",
+          "specs": [
+            { "label": "Sensor Enclosure", "value": "Aluminium Anodised / SS316 (Optional)" },
+            { "label": "Gears", "value": "Aluminium Anodised / SS 316" },
+            { "label": "O-Ring", "value": "NBR / Viton / Silicon" },
+            { "label": "Accuracy", "value": "±1% Full Scale" },
+            { "label": "Working Pressure", "value": "10 Bar Std." },
+            { "label": "Fluid Temperature", "value": "-40°C to 80°C" },
+            { "label": "Power Supply", "value": "3-24V DC" },
+            { "label": "Output Signal", "value": "NPN Open Collector" }
+          ],
+          "pipeRange": [
+            { "size": "15", "minFlow": 5, "maxFlow": 20, "unit": "LPM" },
+            { "size": "20", "minFlow": 10, "maxFlow": 40, "unit": "LPM" },
+            { "size": "25", "minFlow": 20, "maxFlow": 75, "unit": "LPM" },
+            { "size": "40", "minFlow": 30, "maxFlow": 150, "unit": "LPM" },
+            { "size": "50", "minFlow": 50, "maxFlow": 300, "unit": "LPM" }
+          ],
+          "applications": [
+            "Kerosene",
+            "Diesel",
+            "Petrol",
+            "Light Oil",
+            "Heavy Oil",
+            "Lubricants"
+          ],
+          "quoteType": "both",
+          "featured": true,
+          "inStock": true,
+          "leadTime": "7-14 business days",
+          "warranty": "12 months"
+        }
+      ]
+    },
+    {
+      "id": "low-flow-sensor",
+      "name": "Low Flow Sensors",
+      "slug": "low-flow-sensor",
+      "description": "For dosing, batching and vending applications",
+      "products": [
+        {
+          "id": "lf-mini",
+          "name": "Low Flow Sensor",
+          "slug": "low-flow-sensor",
+          "category": "Low Flow Sensors",
+          "categorySlug": "low-flow-sensor",
+          "shortDescription": "Precision measurement for very small flow quantities",
+          "fullDescription": "Precision low flow sensor for clear liquids. Suitable for dosing, batching and vending applications where very small flow quantities need to be measured accurately.",
+          "image": "/images/products/low-flow.jpg",
+          "specs": [
+            { "label": "Suitable For", "value": "Clear liquids" },
+            { "label": "Max Temperature", "value": "60°C" },
+            { "label": "Accuracy", "value": "±1%" },
+            { "label": "Applications", "value": "Dosing, Batching, Vending" }
+          ],
+          "applications": [
+            "Dosing Systems",
+            "Batching",
+            "Vending Machines",
+            "Laboratory Applications",
+            "Pharmaceutical"
+          ],
+          "quoteType": "standard",
+          "featured": false,
+          "inStock": true,
+          "leadTime": "5-7 business days",
+          "warranty": "12 months"
+        }
+      ]
+    },
+    {
+      "id": "conductivity-meter",
+      "name": "Conductivity Meters",
+      "slug": "conductivity-meter",
+      "description": "Microcontroller-based conductivity and TDS measurement",
+      "products": [
+        {
+          "id": "ct100",
+          "name": "CT 100 Conductivity Meter",
+          "slug": "conductivity-meter-ct100",
+          "category": "Conductivity Meters",
+          "categorySlug": "conductivity-meter",
+          "shortDescription": "Economical conductivity meter for basic applications",
+          "fullDescription": "CT 100 offers reliable conductivity measurement with basic features for water treatment applications.",
+          "image": "/images/products/conductivity.jpg",
+          "specs": [
+            { "label": "Model", "value": "CT 100" },
+            { "label": "Accuracy", "value": "±1% Full Scale" },
+            { "label": "Power Supply", "value": "230V AC" },
+            { "label": "Display", "value": "LED Panel Mount" },
+            { "label": "Cable Length", "value": "3 metre (Standard)" },
+            { "label": "Cell Range", "value": "0.01 / 0.10 / 1.00 Cell" }
+          ],
+          "quoteType": "standard",
+          "featured": false,
+          "inStock": true,
+          "leadTime": "5-7 business days",
+          "warranty": "12 months"
+        },
+        {
+          "id": "ct200",
+          "name": "CT 200 Conductivity Meter",
+          "slug": "conductivity-meter-ct200",
+          "category": "Conductivity Meters",
+          "categorySlug": "conductivity-meter",
+          "shortDescription": "Advanced conductivity meter with relay outputs",
+          "fullDescription": "CT 200 features relay outputs for control applications and enhanced measurement accuracy.",
+          "image": "/images/products/conductivity.jpg",
+          "specs": [
+            { "label": "Model", "value": "CT 200" },
+            { "label": "Accuracy", "value": "±1% Full Scale" },
+            { "label": "Power Supply", "value": "230V AC" },
+            { "label": "Display", "value": "LED Panel Mount" },
+            { "label": "Cable Length", "value": "3 metre (Standard)" },
+            { "label": "Cell Range", "value": "0.01 / 0.10 / 1.00 Cell" },
+            { "label": "Output", "value": "2 Relay (Potential Free)" }
+          ],
+          "quoteType": "standard",
+          "featured": true,
+          "inStock": true,
+          "leadTime": "7-10 business days",
+          "warranty": "12 months"
+        },
+        {
+          "id": "ct300",
+          "name": "CT 300 Conductivity Meter",
+          "slug": "conductivity-meter-ct300",
+          "category": "Conductivity Meters",
+          "categorySlug": "conductivity-meter",
+          "shortDescription": "Industrial-grade conductivity meter with full communication",
+          "fullDescription": "CT 300 offers the most comprehensive features including 4-20mA output, RS232, RS485 communication for integration with industrial control systems.",
+          "image": "/images/products/conductivity.jpg",
+          "specs": [
+            { "label": "Model", "value": "CT 300" },
+            { "label": "Accuracy", "value": "±1% Full Scale" },
+            { "label": "Power Supply", "value": "230V AC" },
+            { "label": "Display", "value": "LED Panel Mount (96×96×80 mm)" },
+            { "label": "Output", "value": "4-20mA / 0-10VDC / RS232 / RS485" },
+            { "label": "Insulator Material", "value": "Epoxy Resin & PTFE with Silicon O-Rings" },
+            { "label": "Pressure Rating", "value": "6.9 Bar @ 100°C (Polypro) / 13.8 Bar @ 120°C (SS316)" }
+          ],
+          "applications": [
+            "DM Water",
+            "RO Water",
+            "Industrial Process Water",
+            "Wastewater"
+          ],
+          "quoteType": "both",
+          "featured": true,
+          "inStock": true,
+          "leadTime": "10-14 business days",
+          "warranty": "12 months"
+        }
+      ]
+    },
+    {
+      "id": "ph-meter",
+      "name": "pH Meters",
+      "slug": "ph-meter",
+      "description": "High accuracy pH measurement for RO, STP and ETP",
+      "products": [
+        {
+          "id": "ph100",
+          "name": "PH 100 pH Meter",
+          "slug": "ph-meter-ph100",
+          "category": "pH Meters",
+          "categorySlug": "ph-meter",
+          "shortDescription": "Economical pH meter for basic applications",
+          "fullDescription": "PH 100 offers reliable pH measurement with basic features for water treatment applications.",
+          "image": "/images/products/ph-meter.jpg",
+          "specs": [
+            { "label": "Model", "value": "PH 100" },
+            { "label": "Range", "value": "00.00 – 14.00 pH" },
+            { "label": "Accuracy", "value": "±1% Full Scale" },
+            { "label": "Temperature Range", "value": "0–60°C" }
+          ],
+          "quoteType": "standard",
+          "featured": false,
+          "inStock": true,
+          "leadTime": "5-7 business days",
+          "warranty": "12 months"
+        },
+        {
+          "id": "ph200",
+          "name": "PH 200 pH Meter",
+          "slug": "ph-meter-ph200",
+          "category": "pH Meters",
+          "categorySlug": "ph-meter",
+          "shortDescription": "pH meter with relay control outputs",
+          "fullDescription": "PH 200 features relay outputs for control applications and temperature compensation.",
+          "image": "/images/products/ph-meter.jpg",
+          "specs": [
+            { "label": "Model", "value": "PH 200" },
+            { "label": "Range", "value": "00.00 – 14.00 pH" },
+            { "label": "Accuracy", "value": "±1% Full Scale" },
+            { "label": "Temperature Accuracy", "value": "±0.1°C" },
+            { "label": "Temperature Range", "value": "0–60°C (up to 130°C with Teflon/SS316)" },
+            { "label": "Output", "value": "2 Relay (Potential Free)" }
+          ],
+          "quoteType": "standard",
+          "featured": true,
+          "inStock": true,
+          "leadTime": "7-10 business days",
+          "warranty": "12 months"
+        },
+        {
+          "id": "ph300",
+          "name": "PH 300 pH Meter",
+          "slug": "ph-meter-ph300",
+          "category": "pH Meters",
+          "categorySlug": "ph-meter",
+          "shortDescription": "Industrial-grade pH meter with full communication",
+          "fullDescription": "PH 300 offers comprehensive features including 4-20mA output, RS232, RS485 communication for industrial integration.",
+          "image": "/images/products/ph-meter.jpg",
+          "specs": [
+            { "label": "Model", "value": "PH 300" },
+            { "label": "Range", "value": "00.00 – 14.00 pH" },
+            { "label": "Accuracy", "value": "±1% Full Scale" },
+            { "label": "Temperature Accuracy", "value": "±0.1°C" },
+            { "label": "Temperature Range", "value": "0–60°C (up to 130°C with Teflon/SS316)" },
+            { "label": "Pressure Range", "value": "0–6 Bar Std." },
+            { "label": "Output", "value": "4-20mA / RS232 / RS485" },
+            { "label": "Sensor Body", "value": "Glass / PVC / PTFE / SS304 (Optional)" }
+          ],
+          "applications": [
+            "RO Plants",
+            "STP",
+            "ETP",
+            "Chemical Processing",
+            "Food & Beverage"
+          ],
+          "quoteType": "both",
+          "featured": true,
+          "inStock": true,
+          "leadTime": "10-14 business days",
+          "warranty": "12 months"
+        }
+      ]
+    }
+  ]
+}

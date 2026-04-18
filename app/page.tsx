@@ -1,65 +1,303 @@
+import Link from "next/link";
 import Image from "next/image";
+import { Shield, Settings, Target, ArrowRight, Phone, Mail, MapPin } from "lucide-react";
+import { FeaturedProductCard } from "@/components/product/ProductCard";
+import { getFeaturedProducts, getProductsData } from "@/lib/products";
+import { CONTACT_INFO, INDUSTRIES, SITE_CONFIG } from "@/lib/constants";
+import type { Metadata } from "next";
 
-export default function Home() {
+export const metadata: Metadata = {
+  title: "Accurate Devices | Precision Flow Measurement Solutions Since 2017",
+  description:
+    "Leading manufacturer of industrial flow meters, conductivity meters, and pH instruments. Precision-engineered measurement solutions for harsh industrial environments.",
+};
+
+export default function HomePage() {
+  const featuredProducts = getFeaturedProducts();
+  const productsData = getProductsData();
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
+    <main className="flex-1 relative isolate">
+      {/* Hero Section */}
+      <section className="relative min-h-[600px] flex flex-col justify-center px-8 md:px-20 overflow-hidden bg-primary isolate">
+        {/* Background pattern - only ONE overlay */}
+        <div className="absolute inset-0 opacity-20 pointer-events-none z-0">
+          <div
+            className="w-full h-full"
+            style={{
+              backgroundImage: `linear-gradient(30deg, #101a77 12%, transparent 12.5%, transparent 87%, #101a77 87.5%, #101a77), linear-gradient(150deg, #101a77 12%, transparent 12.5%, transparent 87%, #101a77 87.5%, #101a77)`,
+              backgroundSize: "80px 140px",
+            }}
+          />
+        </div>
+
+        {/* Main content */}
+        <div className="relative z-10 max-w-4xl mx-auto lg:mx-0">
+          <p className="technical-label text-inverse-primary mb-4">
+            Industrial Instrument Engineering
+          </p>
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold text-white tracking-tighter leading-none mb-8">
+            One Stop Solution for{" "}
+            <span className="text-secondary">Process Control</span>
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+          <p className="text-xl text-primary-fixed leading-relaxed max-w-2xl mb-10 font-light">
+            {SITE_CONFIG.description}
+          </p>
+          <div className="flex flex-wrap gap-4">
+            <Link
+              href="/products"
+              className="bg-white text-primary px-8 py-4 font-headline uppercase font-bold tracking-widest text-sm hover:bg-surface-container-high transition-colors"
             >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              View Products
+            </Link>
+            <Link
+              href="/quote"
+              className="border border-white/30 text-white px-8 py-4 font-headline uppercase font-bold tracking-widest text-sm hover:bg-white/10 transition-colors"
             >
-              Learning
-            </a>{" "}
-            center.
+              Request a Quote
+            </Link>
+          </div>
+        </div>
+
+        {/* Bottom right tech box - CORRECT positioning */}
+        <div className="absolute bottom-0 right-0 w-1/3 h-1/2 border-t border-l border-white/10 hidden lg:block z-10">
+          <div className="p-8 font-mono text-[10px] text-white/20 uppercase tracking-tighter">
+            REF-SPEC: AD-9921-X<br />
+            TOLERANCE: +/- 0.001MM<br />
+            MATERIAL: SS-316L / PTFE<br />
+            STATUS: SYSTEM ACTIVE
+          </div>
+        </div>
+      </section>
+
+      {/* Company Intro */}
+      <section className="py-24 px-8 md:px-20 bg-surface flex flex-col lg:flex-row gap-16 items-start">
+        <div className="lg:w-1/3 lg:sticky lg:top-32">
+          <div className="w-16 h-1 bg-secondary mb-8" />
+          <h2 className="text-4xl font-bold text-primary mb-6">
+            Engineered for Industrial Mastery
+          </h2>
+          <p className="text-on-surface-variant leading-relaxed">
+            Accurate Devices stands at the forefront of technical instrumentation,
+            serving as a leading manufacturer of flow, conductivity, and pH instruments.
+            Our mission is to provide instruments that don&apos;t just measure—they endure.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        <div className="lg:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-1 bg-surface-container-low p-1">
+          <div className="bg-white p-10 flex flex-col justify-between aspect-square">
+            <Target className="text-primary text-4xl" />
+            <div>
+              <h3 className="text-xl font-bold mb-2">High Precision</h3>
+              <p className="text-sm text-on-surface-variant">
+                Class-leading accuracy thresholds for critical industrial processes.
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-white p-10 flex flex-col justify-between aspect-square">
+            <Shield className="text-primary text-4xl" />
+            <div>
+              <h3 className="text-xl font-bold mb-2">Rugged Design</h3>
+              <p className="text-sm text-on-surface-variant">
+                Built with industrial-grade SS-316L and high-performance polymers.
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-white p-10 flex flex-col justify-between aspect-square">
+            <Settings className="text-primary text-4xl" />
+            <div>
+              <h3 className="text-xl font-bold mb-2">Reliability</h3>
+              <p className="text-sm text-on-surface-variant">
+                Minimized maintenance cycles with solid-state sensors.
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-primary text-white p-10 flex flex-col justify-between aspect-square">
+            <h3 className="text-3xl font-bold tracking-tighter">25+ Years</h3>
+            <p className="text-sm text-primary-fixed opacity-70">
+              Of uncompromised excellence in process instrumentation engineering.
+            </p>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      {/* Product Categories */}
+      <section className="py-24 px-8 md:px-20 bg-surface-container-low">
+        <div className="flex justify-between items-end mb-12">
+          <div>
+            <p className="technical-label text-secondary mb-2">
+              Instrumentation Portfolio
+            </p>
+            <h2 className="text-4xl font-bold text-primary">Product Categories</h2>
+          </div>
+          <Link
+            href="/products"
+            className="hidden md:block text-sm font-bold uppercase tracking-widest border-b border-primary pb-1 hover:text-secondary transition-colors"
+          >
+            View Full Catalog
+          </Link>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-auto md:h-[600px]">
+          <div className="md:col-span-2 md:row-span-2 relative group overflow-hidden bg-primary">
+            <div className="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent z-10" />
+            <div className="absolute bottom-0 left-0 p-8 z-20">
+              <h3 className="text-white text-3xl font-bold mb-2">
+                Electromagnetic Flowmeters
+              </h3>
+              <p className="text-primary-fixed mb-4">
+                Precision measurement for conductive liquids.
+              </p>
+              <Link
+                href="/products/electromagnetic-flowmeter"
+                className="bg-secondary text-white px-4 py-2 text-xs font-bold uppercase tracking-widest hover:bg-secondary/90 transition-colors"
+              >
+                Explore Series
+              </Link>
+            </div>
+          </div>
+
+          <div className="md:col-span-2 md:row-span-1 relative group overflow-hidden bg-slate-900">
+            <div className="absolute inset-0 flex items-center justify-center opacity-50">
+             <Image
+                      src="/images/products/turbine-ad200.jpg"
+                      fill
+                      alt="..."
+                      sizes="(max-width: 768px) 100vw,
+                            (max-width: 1200px) 50vw,
+                            33vw"
+                    />
+            </div>
+            <div className="absolute bottom-0 left-0 p-8 z-10">
+              <h3 className="text-white text-xl font-bold mb-1">
+                Turbine & PD Flowmeters
+              </h3>
+              <p className="text-slate-300 text-sm">
+                High-accuracy volumetric flow for low viscosity liquids.
+              </p>
+            </div>
+          </div>
+
+          <div className="md:col-span-1 md:row-span-1 bg-white p-8 border-l-4 border-secondary flex flex-col justify-center">
+            <h3 className="text-primary font-bold mb-2 uppercase tracking-tighter">
+              pH & Conductivity
+            </h3>
+            <p className="text-on-surface-variant text-xs">
+              Analytical probes and transmitters for chemical process monitoring.
+            </p>
+          </div>
+
+          <div className="md:col-span-1 md:row-span-1 bg-white p-8 border-l-4 border-primary flex flex-col justify-center">
+            <h3 className="text-primary font-bold mb-2 uppercase tracking-tighter">
+              Level Sensors
+            </h3>
+            <p className="text-on-surface-variant text-xs">
+              Ultrasonic and hydrostatic solutions for tank management.
+            </p>
+          </div>
+        </div>
+      </section>
+ 
+      {/* Featured Products */}
+      <section className="py-24 px-8 md:px-20 bg-white">
+        <h2 className="text-sm font-black uppercase tracking-[0.2em] text-outline-variant mb-12 text-center">
+          Featured Technical Solutions
+        </h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+          {featuredProducts.slice(0, 3).map((product) => (
+            <FeaturedProductCard key={product.id} product={product} />
+          ))}
+        </div>
+      </section>
+
+      {/* Industries Served */}
+      <section className="py-24 px-8 md:px-20 bg-tertiary text-white overflow-hidden relative">
+
+        <div className="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-20">
+          <div>
+            <h2 className="text-5xl font-bold tracking-tighter mb-8 leading-tight">
+              Delivering Precision Across Diverse{" "}
+              <span className="text-secondary">Industrial Ecosystems</span>
+            </h2>
+            <div className="space-y-6">
+              {INDUSTRIES.slice(0, 3).map((industry) => (
+                <div key={industry.id} className="flex gap-6 items-start">
+                  <span className="w-10 h-[1px] bg-secondary mt-3" />
+                  <div>
+                    <h4 className="font-bold text-xl mb-1">{industry.name}</h4>
+                    <p className="text-tertiary-fixed-dim text-sm">
+                      {industry.description}
+                    </p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="bg-secondary p-12 self-center">
+            <h3 className="text-2xl font-bold mb-6 tracking-tight">
+              Need a Custom  Solution?
+            </h3>
+            <Link
+              href="/contact"
+              className="inline-block bg-primary text-white px-8 py-4 uppercase font-headline font-bold text-xs tracking-widest hover:brightness-110 transition-all"
+            >
+              Consult with us
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Quick Contact Strip */}
+      <section className="bg-surface-container px-8 md:px-20 py-10 flex flex-col md:flex-row justify-between items-center gap-8 border-y border-outline-variant/20">
+        <div className="flex items-center gap-4">
+          <div className="bg-white p-3">
+            <Phone className="text-primary h-6 w-6" />
+          </div>
+          <div>
+            <p className="technical-label text-[10px] text-outline">Sales Hotline</p>
+            <p className="font-bold text-primary tracking-wider">
+              {CONTACT_INFO.phone}
+            </p>
+          </div>
+        </div>
+
+        <div className="flex items-center gap-4">
+          <div className="bg-white p-3">
+            <Mail className="text-primary h-6 w-6" />
+          </div>
+          <div>
+            <p className="technical-label text-[10px] text-outline">
+              Technical Support
+            </p>
+            <p className="font-bold text-primary tracking-wider">
+              {CONTACT_INFO.email}
+            </p>  
+          </div>
+        </div>
+
+        <div className="flex items-center gap-4">
+          <div className="bg-white p-3">
+            <MapPin className="text-primary h-6 w-6" />
+          </div>
+          <div>
+            <p className="technical-label text-[10px] text-outline">Factory HQ</p>
+            <p className="font-bold text-primary tracking-wider text-sm">
+              {CONTACT_INFO.address.city}, {CONTACT_INFO.address.postalCode}
+            </p>
+          </div>
+        </div>
+
+        <Link
+          href="/contact"
+          className="bg-primary text-white px-8 py-4 font-headline text-xs font-bold uppercase tracking-widest hover:bg-primary-container transition-colors whitespace-nowrap"
+        >
+          Enquiry Form
+        </Link>
+      </section>
+    </main>
   );
 }
