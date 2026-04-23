@@ -80,7 +80,7 @@ function StandardQuoteContent() {
               href="/products"
               className="bg-primary text-white px-6 py-3 font-bold uppercase tracking-widest text-sm hover:bg-primary-container transition-all"
             >
-              Continue Shopping
+             Go to main
             </Link>
             <a
               href={`https://wa.me/${WHATSAPP_CONFIG.number}?text=${encodeURIComponent(

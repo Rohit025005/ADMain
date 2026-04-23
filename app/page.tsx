@@ -126,79 +126,79 @@ export default function HomePage() {
 
       {/* Product Categories */}
       <section className="py-24 px-8 md:px-20 bg-surface-container-low">
-        <div className="flex justify-between items-end mb-12">
-          <div>
-            <p className="technical-label text-secondary mb-2">
-              Instrumentation Portfolio
-            </p>
-            <h2 className="text-4xl font-bold text-primary">Product Categories</h2>
-          </div>
-          <Link
-            href="/products"
-            className="hidden md:block text-sm font-bold uppercase tracking-widest border-b border-primary pb-1 hover:text-secondary transition-colors"
-          >
-            View Full Catalog
-          </Link>
-        </div>
-
         <div className="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-auto md:h-[600px]">
-          <div className="md:col-span-2 md:row-span-2 relative group overflow-hidden bg-primary">
-            <div className="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent z-10" />
-            <div className="absolute bottom-0 left-0 p-8 z-20">
-              <h3 className="text-white text-3xl font-bold mb-2">
-                Electromagnetic Flowmeters
-              </h3>
-              <p className="text-primary-fixed mb-4">
-                Precision measurement for conductive liquids.
-              </p>
-              <Link
-                href="/products/electromagnetic-flowmeter"
-                className="bg-secondary text-white px-4 py-2 text-xs font-bold uppercase tracking-widest hover:bg-secondary/90 transition-colors"
-              >
-                Explore Series
-              </Link>
-            </div>
-          </div>
 
-          <div className="md:col-span-2 md:row-span-1 relative group overflow-hidden bg-slate-900">
-            <div className="absolute inset-0 flex items-center justify-center opacity-50">
-             <Image
-                      src="/images/products/turbine-ad200.jpg"
-                      fill
-                      alt="..."
-                      sizes="(max-width: 768px) 100vw,
-                            (max-width: 1200px) 50vw,
-                            33vw"
-                    />
-            </div>
-            <div className="absolute bottom-0 left-0 p-8 z-10">
-              <h3 className="text-white text-xl font-bold mb-1">
-                Turbine & PD Flowmeters
-              </h3>
-              <p className="text-slate-300 text-sm">
-                High-accuracy volumetric flow for low viscosity liquids.
-              </p>
-            </div>
-          </div>
+  {/* BIG CARD */}
+  <div className="md:col-span-2 md:row-span-2 relative group overflow-hidden">
+    
+    <Image
+      src="/images/products/electromagnetic-banner2.png"
+      alt="Electromagnetic Flowmeter"
+      fill
+      className="object-cover group-hover:scale-105 transition-transform duration-700"
+      sizes="(max-width: 768px) 100vw, 50vw"
+    />
 
-          <div className="md:col-span-1 md:row-span-1 bg-white p-8 border-l-4 border-secondary flex flex-col justify-center">
-            <h3 className="text-primary font-bold mb-2 uppercase tracking-tighter">
-              pH & Conductivity
-            </h3>
-            <p className="text-on-surface-variant text-xs">
-              Analytical probes and transmitters for chemical process monitoring.
-            </p>
-          </div>
+    <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/50 to-transparent z-10" />
 
-          <div className="md:col-span-1 md:row-span-1 bg-white p-8 border-l-4 border-primary flex flex-col justify-center">
-            <h3 className="text-primary font-bold mb-2 uppercase tracking-tighter">
-              Level Sensors
-            </h3>
-            <p className="text-on-surface-variant text-xs">
-              Ultrasonic and hydrostatic solutions for tank management.
-            </p>
-          </div>
-        </div>
+    <div className="absolute bottom-0 left-0 p-8 z-20">
+      <h3 className="text-white text-3xl font-bold mb-2">
+        Electromagnetic Flowmeters
+      </h3>
+      <p className="text-primary-fixed mb-4">
+        Precision measurement for conductive liquids.
+      </p>
+      <Link
+        href="/products/electromagnetic-flowmeter"
+        className="bg-secondary text-white px-4 py-2 text-xs font-bold uppercase tracking-widest hover:bg-secondary/90 transition-colors"
+      >
+        Explore Series
+      </Link>
+    </div>
+  </div>
+
+  {/* TOP RIGHT */}
+  <div className="md:col-span-2 md:row-span-1 relative group overflow-hidden">
+    
+    <Image
+      src="/images/products/industries.jpg"
+      alt="Turbine Flowmeter"
+      fill
+      className="object-cover opacity-60 group-hover:scale-100 transition-transform duration-700"
+      sizes="(max-width: 768px) 100vw, 50vw"
+    />
+
+    <div className="absolute bottom-0 left-0 p-8 z-10">
+      <h3 className="text-white text-xl font-bold mb-1">
+        Turbine & PD Flowmeters
+      </h3>
+      <p className="text-slate-300 text-sm">
+        High-accuracy volumetric flow for low viscosity liquids.
+      </p>
+    </div>
+  </div>
+
+  {/* BOTTOM LEFT */}
+  <div className="md:col-span-1 md:row-span-1 bg-white p-8 border-l-4 border-secondary flex flex-col justify-center">
+    <h3 className="text-primary font-bold mb-2 uppercase tracking-tighter">
+      pH & Conductivity
+    </h3>
+    <p className="text-on-surface-variant text-xs">
+      Analytical probes and transmitters for chemical process monitoring.
+    </p>
+  </div>
+
+  {/* BOTTOM RIGHT */}
+  <div className="md:col-span-1 md:row-span-1 bg-white p-8 border-l-4 border-primary flex flex-col justify-center">
+    <h3 className="text-primary font-bold mb-2 uppercase tracking-tighter">
+      Level Sensors
+    </h3>
+    <p className="text-on-surface-variant text-xs">
+      Ultrasonic and hydrostatic solutions for tank management.
+    </p>
+  </div>
+
+</div>
       </section>
  
       {/* Featured Products */}
@@ -301,3 +301,34 @@ export default function HomePage() {
     </main>
   );
 }
+
+//   <div className="md:col-span-2 md:row-span-2 relative group overflow-hidden">
+  
+//                   {/* IMAGE */}
+//                   <Image
+//                     src="/images/electromagnetic-flowmeter-banner.jpg" // change path
+//                     alt="Electromagnetic Flowmeter"
+//                     fill
+//                     className="object-cover group-hover:scale-105 transition-transform duration-700"
+//                     sizes="(max-width: 768px) 100vw, 50vw"
+//                   />
+
+//                   {/* OVERLAY (for readability) */}
+//                   <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent z-10" />
+
+//                   {/* CONTENT */}
+//                   <div className="absolute bottom-0 left-0 p-8 z-20">
+//                     <h3 className="text-white text-3xl font-bold mb-2">
+//                       Electromagnetic Flowmeters
+//                     </h3>
+//                     <p className="text-primary-fixed mb-4">
+//                       Precision measurement for conductive liquids.
+//                     </p>
+//                     <Link
+//                       href="/images/products/banner2.png"
+//                       className="bg-secondary text-white px-4 py-2 text-xs font-bold uppercase tracking-widest hover:bg-secondary/90 transition-colors"
+//                     >
+//                       Explore Series
+//                     </Link>
+//                   </div>
+// </div>

@@ -17,15 +17,14 @@ export default function ThankYouPage() {
           Thank You!
         </h1>
         <p className="text-on-surface-variant mb-8 leading-relaxed">
-          Your inquiry has been submitted successfully. Our engineering team will
-          review your requirements and respond within 2 hours during business hours.
+          Your inquiry has been submitted successfully.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link
             href="/products"
             className="bg-primary text-white px-6 py-4 font-bold uppercase tracking-widest text-sm hover:bg-primary-container transition-all inline-flex items-center justify-center gap-2"
           >
-            Continue Shopping <ArrowRight className="h-4 w-4" />
+             Go to main <ArrowRight className="h-4 w-4" />
           </Link>
           <a
             href={`https://wa.me/${WHATSAPP_CONFIG.number}?text=${encodeURIComponent(

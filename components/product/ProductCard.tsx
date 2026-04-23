@@ -18,15 +18,13 @@ export default function ProductCard({ product, className }: ProductCardProps) {
       )}
     >
       <div className="aspect-square bg-surface-container-low mb-6 relative overflow-hidden">
-        <div className="absolute inset-0 flex items-center justify-center p-8">
-          <Image
+        <Image
             src={product.image}
             alt={product.name}
             fill
-            className="object-contain transition-all duration-500 group-hover:scale-105"
+            className="object-contain p-8 transition-all duration-500 group-hover:scale-105"
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           />
-        </div>
         {product.inStock && (
           <div className="absolute top-4 right-4 bg-secondary text-white text-[9px] font-bold uppercase tracking-widest px-2 py-1">
             In Stock
