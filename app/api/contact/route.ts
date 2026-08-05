@@ -2,28 +2,41 @@ import { NextResponse } from "next/server";
 import { Resend } from "resend";
 import { getContactNotificationHtml } from "@/lib/email/templates/contact-notification";
 import { getContactConfirmationHtml } from "@/lib/email/templates/contact-confirmation";
+import { checkRateLimit } from "@/lib/rate-limit";
+import { sanitizeForSubject } from "@/lib/sanitize";
+import { contactSchema } from "@/lib/validation";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
 export async function POST(request: Request) {
   try {
-    const body = await request.json();
-    const { name, company, email, inquiryType, message } = body;
-
-    if (!name || !email || !message) {
+    const rateLimit = checkRateLimit(request);
+    if (!rateLimit.allowed) {
       return NextResponse.json(
-        { error: "Name, email, and message are required" },
+        { error: "Too many requests. Please try again later." },
+        { status: 429 }
+      );
+    }
+
+    const body = await request.json();
+    const parseResult = contactSchema.safeParse(body);
+
+    if (!parseResult.success) {
+      return NextResponse.json(
+        { error: "Invalid input", details: parseResult.error.flatten().fieldErrors },
         { status: 400 }
       );
     }
 
+    const { name, company, email, inquiryType, message } = parseResult.data;
+    const safeName = sanitizeForSubject(name);
     const emailTo = process.env.EMAIL_TO || "info@accuratedevices.co.in";
     const emailFrom = process.env.EMAIL_FROM || "Accurate Devices <onboarding@resend.dev>";
 
     await resend.emails.send({
       from: emailFrom,
       to: emailTo,
-      subject: `New Contact Inquiry from ${name} - ${inquiryType || "General"}`,
+      subject: `New Contact Inquiry from ${safeName} - ${inquiryType || "General"}`,
       html: getContactNotificationHtml({
         name,
         email,

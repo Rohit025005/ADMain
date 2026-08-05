@@ -39,7 +39,7 @@ export const WHATSAPP_CONFIG = {
     `Hello Accurate Devices, I would like to enquire about ${
       productName || "your products"
     }. Can you share pricing and specifications?`,
-  ctaText: "Chat with Engineering",
+  ctaText: "contact with us",
 } as const;
 
 export const EMAIL_CONFIG = {

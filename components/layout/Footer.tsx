@@ -37,7 +37,7 @@ export default function Footer() {
               ))}
               <li>
                 <Link
-                  href="/quote"
+                  href="/quote/standard"
                   className="text-sm text-tertiary-fixed-dim hover:text-white transition-colors"
                 >
                   Request Quote
@@ -100,13 +100,13 @@ export default function Footer() {
           </p>
           <div className="flex gap-6">
             <Link
-              href="#"
+              href="/privacy"
               className="text-xs uppercase tracking-[0.05em] text-slate-400 hover:text-white transition-colors"
             >
               Privacy Policy
             </Link>
             <Link
-              href="#"
+              href="/terms"
               className="text-xs uppercase tracking-[0.05em] text-slate-400 hover:text-white transition-colors"
             >
               Terms of Service

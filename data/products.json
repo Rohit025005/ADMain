@@ -15,8 +15,7 @@
           "shortDescription": "Compact flow sensor with ±2% accuracy for clear liquids",
           "fullDescription": "Accurate Devices present AD 200 Series of Paddle Wheel Turbine Flowmeter, which is a combination of electromechanical pulse sensor generating frequency and signal proportional to the flow.",
           "image": "/images/products/turbine-ad200.jpg",
-          "gallery": ["/images/products/ad200-1.jpg", "/images/products/ad200-2.jpg"],
-          "datasheet": "/pdfs/ad200-datasheet.pdf",
+          "gallery": [],
           "specs": [
             { "label": "Flow Range", "value": "0.2 - 1260 m³/hr" },
             { "label": "Flow Velocity", "value": "0.5 - 5 m/sec" },
@@ -108,7 +107,7 @@
           "categorySlug": "turbine-flowmeter",
           "shortDescription": "Advanced turbine meter with ±1% accuracy and RS485 communication",
           "fullDescription": "AD 300 Series offers higher accuracy (±1% FSD) with advanced communication options including RS232 and RS485 for integration with PLC and SCADA systems.",
-          "image": "/images/products/turbine-ad300.jpg",
+          "image": "/images/products/turbine-flowmeter.png",
           "specs": [
             { "label": "Flow Range", "value": "0.2 - 1260 m³/hr" },
             { "label": "Accuracy", "value": "±1% FSD" },
@@ -139,8 +138,8 @@
           "slug": "electromagnetic-flowmeter",
           "category": "Electromagnetic Flowmeters",
           "categorySlug": "electromagnetic-flowmeter",
-          "shortDescription": "Most advanced electromagnetic flowmeter for conductive liquids",
-          "fullDescription": "Most advanced Electromagnetic Flowmeter suitable for wide range of pressure and temperature and different applications in water treatment and measurement. Effective velocity 0.3 to 12 m/sec.",
+          "shortDescription": "Electromagnetic flowmeter for conductive liquids",
+          "fullDescription": " Electromagnetic Flowmeter suitable for wide range of pressure and temperature and different applications in water treatment and measurement. Effective velocity 0.3 to 12 m/sec.",
           "image": "/images/products/electromagnetic.jpg",
           "specs": [
             { "label": "Flow Range", "value": "0.3 to 12 m/sec" },

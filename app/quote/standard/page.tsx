@@ -72,8 +72,7 @@ function StandardQuoteContent() {
             Quote Request Submitted
           </h2>
           <p className="text-on-surface-variant mb-8">
-            Thank you for your inquiry. Our team will review your requirements and
-            respond within {CONTACT_INFO.responseTime}.
+            Thank you for reaching out. We're reviewing your requirements now and will be in touch soon..
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -102,7 +101,7 @@ function StandardQuoteContent() {
     <div className="max-w-7xl mx-auto pt-12 px-4 sm:px-6 lg:px-8 pb-24">
       <Breadcrumbs
         items={[
-          { label: "Quote", href: "/quote" },
+          { label: "Quote", href: "/quote/standard" },
           { label: "Standard Quote" },
         ]}
       />
@@ -248,7 +247,7 @@ function StandardQuoteContent() {
 
             <div className="flex justify-between items-center pt-4">
               <Link
-                href="/quote"
+                href="/products"
                 className="text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2"
               >
                 <ArrowLeft className="h-4 w-4" /> Back

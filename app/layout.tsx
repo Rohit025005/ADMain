@@ -41,17 +41,19 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://www.accuratedevices.co.in",
+    url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.accuratedevices.co.in",
     siteName: "Accurate Devices",
     title: "Accurate Devices | Precision Flow Measurement Solutions",
     description:
       "Leading manufacturer of industrial flow meters, conductivity meters, and pH instruments.",
+    images: ["/og/image.svg"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Accurate Devices | Precision Flow Measurement Solutions",
     description:
       "Leading manufacturer of industrial flow meters, conductivity meters, and pH instruments.",
+    images: ["/og/image.svg"],
   },
   robots: {
     index: true,
@@ -73,9 +75,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`}>
-      <head>
-        <link rel="icon" href="/favicon.ico" sizes="any" />
-      </head>
       <body className="min-h-screen flex flex-col bg-surface text-on-surface antialiased overflow-x-hidden">
         <Header />
         <main className="flex-1 relative isolate">{children}</main>

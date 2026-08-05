@@ -136,29 +136,12 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
           {/* Quick CTAs */}
           <div className="flex flex-col gap-4">
-            <div className="grid grid-cols-2 gap-4">
-              <Link
-                href={`/quote/standard?product=${product.slug}`}
-                className="bg-primary text-on-primary py-4 font-headline uppercase text-[10px] font-bold tracking-[0.15em] text-center hover:bg-primary-container transition-all active:scale-[0.98]"
-              >
-                Request Standard Quote
-              </Link>
-              {product.quoteType === "custom" || product.quoteType === "both" ? (
-                <Link
-                  href={`/quote/custom?product=${product.slug}`}
-                  className="bg-secondary text-on-secondary py-4 font-headline uppercase text-[10px] font-bold tracking-[0.15em] text-center hover:bg-secondary/90 transition-all active:scale-[0.98]"
-                >
-                  Request Custom Quote
-                </Link>
-              ) : (
-                <Link
-                  href={`/quote/standard?product=${product.slug}`}
-                  className="bg-secondary text-on-secondary py-4 font-headline uppercase text-[10px] font-bold tracking-[0.15em] text-center hover:bg-secondary/90 transition-all active:scale-[0.98]"
-                >
-                  Request Quote
-                </Link>
-              )}
-            </div>
+            <Link
+              href={`/quote/standard?product=${product.slug}`}
+              className="w-full bg-primary text-on-primary py-4 font-headline uppercase text-[10px] font-bold tracking-[0.15em] text-center hover:bg-primary-container transition-all active:scale-[0.98]"
+            >
+              Request Quote
+            </Link>
 
             {product.datasheet && (
               <a
@@ -174,13 +157,15 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
             <div className="flex gap-2">
               <a
-                href={`tel:${CONTACT_INFO.phone}`}
+                href={`https://wa.me/${WHATSAPP_CONFIG.number}?text=${encodeURIComponent(WHATSAPP_CONFIG.message(product.name))}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex-1 flex items-center justify-center gap-3 border border-outline-variant py-3 text-[10px] font-bold uppercase tracking-widest hover:border-primary transition-colors"
               >
-                <Phone className="h-4 w-4" /> Call Now
+                <Phone className="h-4 w-4" /> WhatsApp
               </a>
               <a
-                href={`mailto:${CONTACT_INFO.email}`}
+                href={`mailto:${CONTACT_INFO.email}?subject=${encodeURIComponent(`Enquiry about ${product.name}`)}`}
                 className="flex-1 flex items-center justify-center gap-3 border border-outline-variant py-3 text-[10px] font-bold uppercase tracking-widest hover:border-primary transition-colors"
               >
                 <Mail className="h-4 w-4" /> Email Us
@@ -297,7 +282,6 @@ export default async function ProductPage({ params }: ProductPageProps) {
                     src={relProduct.image}
                     alt={relProduct.name}
                     fill
-                    className="object-contain grayscale group-hover:grayscale-0 transition-all duration-500"
                   />
                 </div>
                 <h3 className="text-lg font-bold text-primary group-hover:text-secondary transition-colors">

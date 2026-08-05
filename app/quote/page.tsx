@@ -32,9 +32,7 @@ export default function QuotePage() {
               QUOTATION
             </h1>
             <p className="text-on-surface-variant max-w-md font-medium tracking-tight">
-              Submit your technical specifications. Our engineering team will review
-              the requirements and provide a detailed industrial assessment within
-              24 hours.
+              Submit your technical specifications and we'll follow up with next steps.
             </p>
           </div>
           <div className="flex flex-col items-end gap-2 text-right">
@@ -53,12 +51,9 @@ export default function QuotePage() {
                 <Package className="text-primary h-6 w-6" />
               </div>
               <h2 className="text-2xl font-headline font-bold text-primary mb-4 uppercase tracking-tight">
-                Standard Quote
+                Request Quote
               </h2>
-              <p className="text-on-surface-variant mb-8 leading-relaxed">
-                Request a quote for standard product configurations. Pre-filled with
-                product specifications for quick turnaround.
-              </p>
+
               <ul className="space-y-3 mb-8 text-sm text-on-surface-variant">
                 <li className="flex items-center gap-3">
                   <span className="w-1.5 h-1.5 bg-secondary" />
@@ -81,12 +76,12 @@ export default function QuotePage() {
                 href="/quote/standard"
                 className="w-full bg-primary text-on-primary py-4 font-headline uppercase font-bold tracking-widest text-sm text-center hover:bg-primary-container transition-all flex items-center justify-center gap-2"
               >
-                Request Standard Quote <ArrowRight className="h-4 w-4" />
+                Request  Quote <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
 
             {/* Custom Quote */}
-            <div className="p-8 bg-tertiary text-white relative overflow-hidden">
+            {/* <div className="p-8 bg-tertiary text-white relative overflow-hidden">
               <div className="absolute -right-16 -bottom-16 opacity-10">
                 <Settings className="text-[200px]" />
               </div>
@@ -126,7 +121,7 @@ export default function QuotePage() {
                   Request Custom Quote <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>
-            </div>
+            </div> */}
           </div>
         </section>
 

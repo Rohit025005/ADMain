@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   turbopack: {
-    root: "E:\\accurate_devices_website final\\main\\accurate-devices",
+  root: __dirname,
   },
   images: {
     remotePatterns: [

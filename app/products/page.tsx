@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { getProductsData } from "@/lib/products";
 import ProductGrid from "@/components/product/ProductGrid";
 
@@ -19,17 +20,20 @@ export default function ProductsPage() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="bg-primary py-20 px-8 lg:px-24 flex flex-col items-start gap-6 relative overflow-hidden">
-        <div className="absolute inset-0 opacity-10 pointer-events-none">
-          <div
-            className="w-full h-full"
-            style={{
-              backgroundImage: `linear-gradient(30deg, #101a77 12%, transparent 12.5%, transparent 87%, #101a77 87.5%, #101a77), linear-gradient(150deg, #101a77 12%, transparent 12.5%, transparent 87%, #101a77 87.5%, #101a77)`,
-              backgroundSize: "80px 140px",
-            }}
+      <section className="relative min-h-[400px] flex items-center px-8 md:px-20 py-20 overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <Image
+            src="/images/products/banner101.png"
+            alt="Precision Measurement Banner"
+            fill
+            priority
+            className="object-cover"
           />
         </div>
-        <div className="z-10">
+
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0a0f1c]/90 via-[#0a0f1c]/70 to-transparent z-10" />
+
+        <div className="relative z-20">
           <p className="technical-label text-secondary mb-2">
             Technical Catalog v4.0
           </p>

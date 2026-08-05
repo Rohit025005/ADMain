@@ -231,7 +231,7 @@ export default function ContactPage() {
                     "Submitting..."
                   ) : (
                     <>
-                      Transmit Data
+                      Send
                       <Send className="h-5 w-5" />
                     </>
                   )}

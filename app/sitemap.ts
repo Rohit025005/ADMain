@@ -32,7 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
-      url: `${baseUrl}/quote`,
+      url: `${baseUrl}/quote/standard`,
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 0.8,

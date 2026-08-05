@@ -83,8 +83,7 @@ function CustomQuoteContent() {
             Custom Quote Request Submitted
           </h2>
           <p className="text-on-surface-variant mb-8">
-            Our engineering team will review your custom specifications and respond
-            within {CONTACT_INFO.responseTime}.
+            Thank you for reaching out. We're reviewing your requirements now and will be in touch soon.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

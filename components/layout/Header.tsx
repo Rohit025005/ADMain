@@ -29,7 +29,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 w-full bg-surface-container-lowest border-b border-outline-variant/20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="flex h-16 items-center justify-between">
+        <div className="flex h-14 items-center justify-between">
           <Link
             href="/"
             className="text-xl font-bold tracking-tighter text-primary uppercase font-headline hover:text-primary-container transition-colors"
@@ -58,12 +58,12 @@ export default function Header() {
             <Link
               href="/contact"
               className="text-primary hover:text-primary-container transition-colors"
-              aria-label="Chat with us"
+              aria-label="contact with us"
             >
               <MessageCircle className="h-6 w-6" />
             </Link>
             <Link
-              href="/quote"
+              href="/quote/standard"
               className="bg-primary text-on-primary px-6 py-2.5 text-xs font-bold uppercase tracking-widest hover:bg-primary-container transition-all active:scale-[0.99]"
             >
               Request Quote
@@ -103,7 +103,7 @@ export default function Header() {
               </Link>
             ))}
             <Link
-              href="/quote"
+              href="/quote/standard"
               className="bg-primary text-on-primary px-4 py-3 text-sm font-bold uppercase tracking-widest text-center mt-4"
             >
               Request Quote
