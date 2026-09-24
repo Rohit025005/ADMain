@@ -83,7 +83,7 @@ function CustomQuoteContent() {
             Custom Quote Request Submitted
           </h2>
           <p className="text-on-surface-variant mb-8">
-            Thank you for reaching out. We're reviewing your requirements now and will be in touch soon.
+            Thank you for reaching out. We&apos;re reviewing your requirements now and will be in touch soon.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -109,7 +109,7 @@ function CustomQuoteContent() {
   }
 
   return (
-    <div className="max-w-7xl mx-auto pt-12 px-4 sm:px-6 lg:px-8 pb-24">
+    <div className="max-w-7xl mx-auto pt-8 sm:pt-12 px-4 sm:px-6 lg:px-8 pb-16 sm:pb-24">
       <Breadcrumbs
         items={[
           { label: "Quote", href: "/quote" },
@@ -118,40 +118,40 @@ function CustomQuoteContent() {
       />
 
       {/* Stepper */}
-      <div className="grid grid-cols-3 gap-0 border border-outline-variant/30 mb-12">
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-0 border border-outline-variant/30 mb-8 sm:mb-12">
         <div
-          className={`p-6 ${
+          className={`p-4 sm:p-6 ${
             step >= 1 ? "bg-surface-container-lowest" : "bg-surface-container-low opacity-60"
           } ${step === 1 ? "border-b-4 border-secondary" : ""}`}
         >
           <span className="technical-label text-[10px] tracking-[0.1em] text-secondary font-black">
             STEP 01
           </span>
-          <h3 className="font-headline text-sm font-bold uppercase tracking-wider mt-1">
+          <h3 className="font-headline text-xs sm:text-sm font-bold uppercase tracking-wider mt-1">
             Product Configuration
           </h3>
         </div>
         <div
-          className={`p-6 border-l border-outline-variant/30 ${
+          className={`p-4 sm:p-6 border-t sm:border-t-0 sm:border-l border-outline-variant/30 ${
             step >= 2 ? "bg-surface-container-lowest" : "bg-surface-container-low opacity-60"
           } ${step === 2 ? "border-b-4 border-secondary" : ""}`}
         >
           <span className="technical-label text-[10px] tracking-[0.1em] text-outline font-black">
             STEP 02
           </span>
-          <h3 className="font-headline text-sm font-bold uppercase tracking-wider mt-1">
+          <h3 className="font-headline text-xs sm:text-sm font-bold uppercase tracking-wider mt-1">
             Technical Specs
           </h3>
         </div>
         <div
-          className={`p-6 border-l border-outline-variant/30 ${
+          className={`p-4 sm:p-6 border-t sm:border-t-0 sm:border-l border-outline-variant/30 ${
             step >= 3 ? "bg-surface-container-lowest" : "bg-surface-container-low opacity-60"
           } ${step === 3 ? "border-b-4 border-secondary" : ""}`}
         >
           <span className="technical-label text-[10px] tracking-[0.1em] text-outline font-black">
             STEP 03
           </span>
-          <h3 className="font-headline text-sm font-bold uppercase tracking-wider mt-1">
+          <h3 className="font-headline text-xs sm:text-sm font-bold uppercase tracking-wider mt-1">
             Contact & Submit
           </h3>
         </div>
@@ -159,7 +159,7 @@ function CustomQuoteContent() {
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
         <div className="lg:col-span-2">
-          <h1 className="text-4xl font-bold text-primary mb-2 uppercase tracking-tight">
+          <h1 className="text-3xl sm:text-4xl font-bold text-primary mb-2 uppercase tracking-tight">
             Custom Quote Request
           </h1>
           <p className="text-on-surface-variant mb-8">
@@ -175,12 +175,12 @@ function CustomQuoteContent() {
           <form onSubmit={handleSubmit} className="space-y-8">
             {/* Step 1: Product Configuration */}
             {step === 1 && (
-              <div className="bg-surface-container-low p-8">
-                <h3 className="font-headline text-xl font-bold mb-8 flex items-center gap-2">
+              <div className="bg-surface-container-low p-4 sm:p-8">
+                <h3 className="font-headline text-lg sm:text-xl font-bold mb-8 flex items-center gap-2">
                   <span className="w-2 h-2 bg-secondary" />
                   01. Product Configuration
                 </h3>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 min-w-0">
                   <div className="space-y-2">
                     <label className="text-xs uppercase font-bold tracking-widest text-on-surface-variant">
                       Product Type
@@ -212,7 +212,7 @@ function CustomQuoteContent() {
                   <button
                     type="button"
                     onClick={() => setStep(2)}
-                    className="bg-primary text-white px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-primary-container transition-all"
+                    className="w-full sm:w-auto bg-primary text-white px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-primary-container transition-all"
                   >
                     Next Step
                   </button>
@@ -222,12 +222,12 @@ function CustomQuoteContent() {
 
             {/* Step 2: Technical Specs */}
             {step === 2 && (
-              <div className="bg-surface-container-low p-8">
-                <h3 className="font-headline text-xl font-bold mb-8 flex items-center gap-2">
+              <div className="bg-surface-container-low p-4 sm:p-8">
+                <h3 className="font-headline text-lg sm:text-xl font-bold mb-8 flex items-center gap-2">
                   <span className="w-2 h-2 bg-secondary" />
                   02. Technical Specifications
                 </h3>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 min-w-0">
                   <div className="space-y-2">
                     <label className="text-xs uppercase font-bold tracking-widest text-on-surface-variant">
                       Pipe Size (NB)
@@ -320,18 +320,18 @@ function CustomQuoteContent() {
                     placeholder="Describe your custom requirements, environmental conditions, certifications needed..."
                   />
                 </div>
-                <div className="mt-8 flex justify-between">
+                <div className="mt-8 flex flex-col sm:flex-row gap-4 sm:justify-between">
                   <button
                     type="button"
                     onClick={() => setStep(1)}
-                    className="text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2"
+                    className="w-full sm:w-auto text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center sm:justify-start gap-2"
                   >
                     <ArrowLeft className="h-4 w-4" /> Previous
                   </button>
                   <button
                     type="button"
                     onClick={() => setStep(3)}
-                    className="bg-primary text-white px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-primary-container transition-all"
+                    className="w-full sm:w-auto bg-primary text-white px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-primary-container transition-all"
                   >
                     Next Step
                   </button>
@@ -341,12 +341,12 @@ function CustomQuoteContent() {
 
             {/* Step 3: Contact & Submit */}
             {step === 3 && (
-              <div className="bg-surface-container-low p-8">
-                <h3 className="font-headline text-xl font-bold mb-8 flex items-center gap-2">
+              <div className="bg-surface-container-low p-4 sm:p-8">
+                <h3 className="font-headline text-lg sm:text-xl font-bold mb-8 flex items-center gap-2">
                   <span className="w-2 h-2 bg-secondary" />
                   03. Contact Information
                 </h3>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 min-w-0">
                   <div className="space-y-2">
                     <label className="text-xs uppercase font-bold tracking-widest text-on-surface-variant">
                       Full Name
@@ -399,7 +399,7 @@ function CustomQuoteContent() {
                   </div>
                 </div>
 
-                <div className="mt-8 p-6 border-2 border-dashed border-outline-variant/30 flex flex-col items-center justify-center gap-4">
+                <div className="mt-8 p-4 sm:p-6 border-2 border-dashed border-outline-variant/30 flex flex-col items-center justify-center gap-4">
                   <Upload className="text-4xl text-outline" />
                   <div className="text-center">
                     <p className="font-bold text-primary uppercase">
@@ -411,18 +411,18 @@ function CustomQuoteContent() {
                   </div>
                 </div>
 
-                <div className="mt-8 flex justify-between">
+                <div className="mt-8 flex flex-col sm:flex-row gap-4 sm:justify-between">
                   <button
                     type="button"
                     onClick={() => setStep(2)}
-                    className="text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2"
+                    className="w-full sm:w-auto text-on-surface-variant hover:text-primary transition-colors flex items-center justify-center sm:justify-start gap-2"
                   >
                     <ArrowLeft className="h-4 w-4" /> Previous
                   </button>
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="bg-secondary text-white px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-secondary/90 transition-all flex items-center gap-2 disabled:opacity-50"
+                    className="w-full sm:w-auto bg-secondary text-white px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-secondary/90 transition-all flex items-center justify-center gap-2 disabled:opacity-50"
                   >
                     {isSubmitting ? "Submitting..." : <>Submit Request <Send className="h-4 w-4" /></>}
                   </button>
@@ -434,7 +434,7 @@ function CustomQuoteContent() {
 
         {/* Sidebar */}
         <div className="space-y-6">
-          <div className="p-8 bg-tertiary text-white">
+          <div className="p-6 sm:p-8 bg-tertiary text-white">
             <h4 className="font-headline text-xl font-bold mb-6">
               Custom Engineering
             </h4>

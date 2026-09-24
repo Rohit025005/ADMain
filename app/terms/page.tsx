@@ -7,8 +7,8 @@ export const metadata: Metadata = {
 
 export default function TermsPage() {
   return (
-    <main className="flex-1 relative isolate">
-      <section className="py-24 px-8 md:px-20 max-w-4xl mx-auto">
+    <div className="flex-1 relative isolate">
+      <section className="py-16 sm:py-20 lg:py-24 px-4 sm:px-6 md:px-8 max-w-4xl mx-auto">
         <h1 className="text-4xl font-bold text-primary mb-8">
           Terms of Service
         </h1>
@@ -58,6 +58,6 @@ export default function TermsPage() {
           </p>
         </div>
       </section>
-    </main>
+    </div>
   );
 }

@@ -6,7 +6,7 @@ export interface ContactNotificationData {
   message: string;
 }
 
-// 🔒 escape HTML
+//  escape HTML
 function escapeHtml(str?: string | number): string {
   if (str === undefined || str === null) return "";
   return String(str)
@@ -22,7 +22,7 @@ export function getContactNotificationHtml(
 ): string {
   const { name, email, company, inquiryType, message } = data;
 
-  // ✅ sanitize + fallback
+  //  sanitize + fallback
   const safeName = escapeHtml(name);
   const safeEmail = escapeHtml(email);
   const safeCompany = escapeHtml(company?.trim()) || "Not specified";

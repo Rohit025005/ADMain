@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { ArrowLeft, ArrowRight, CheckCircle, Send, Upload } from "lucide-react";
+import { ArrowLeft, CheckCircle, Send } from "lucide-react";
 import { getProductBySlug, getProductsData } from "@/lib/products";
 import { CONTACT_INFO, WHATSAPP_CONFIG } from "@/lib/constants";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
@@ -72,7 +72,7 @@ function StandardQuoteContent() {
             Quote Request Submitted
           </h2>
           <p className="text-on-surface-variant mb-8">
-            Thank you for reaching out. We're reviewing your requirements now and will be in touch soon..
+            Thank you for reaching out. We&apos;re reviewing your requirements now and will be in touch soon..
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -98,7 +98,7 @@ function StandardQuoteContent() {
   }
 
   return (
-    <div className="max-w-7xl mx-auto pt-12 px-4 sm:px-6 lg:px-8 pb-24">
+    <div className="max-w-7xl mx-auto pt-8 sm:pt-12 px-4 sm:px-6 lg:px-8 pb-16 sm:pb-24">
       <Breadcrumbs
         items={[
           { label: "Quote", href: "/quote/standard" },
@@ -109,7 +109,7 @@ function StandardQuoteContent() {
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
         {/* Form */}
         <div className="lg:col-span-2">
-          <h1 className="text-4xl font-bold text-primary mb-2 uppercase tracking-tight">
+          <h1 className="text-3xl sm:text-4xl font-bold text-primary mb-2 uppercase tracking-tight">
             Standard Quote Request
           </h1>
           <p className="text-on-surface-variant mb-8">
@@ -122,11 +122,11 @@ function StandardQuoteContent() {
             )}
             <form onSubmit={handleSubmit} className="space-y-8">
             {/* Product Selection */}
-            <div className="bg-surface-container-low p-6">
+            <div className="bg-surface-container-low p-4 sm:p-6">
               <h3 className="text-lg font-bold text-primary mb-4 uppercase">
                 Product Selection
               </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 min-w-0">
                 <div className="space-y-2">
                   <label className="text-xs uppercase font-bold tracking-widest text-on-surface-variant">
                     Product
@@ -167,11 +167,11 @@ function StandardQuoteContent() {
             </div>
 
             {/* Contact Details */}
-            <div className="bg-surface-container-low p-6">
+            <div className="bg-surface-container-low p-4 sm:p-6">
               <h3 className="text-lg font-bold text-primary mb-4 uppercase">
                 Contact Details
               </h3>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 min-w-0">
                 <div className="space-y-2">
                   <label className="text-xs uppercase font-bold tracking-widest text-on-surface-variant">
                     Full Name
@@ -226,7 +226,7 @@ function StandardQuoteContent() {
             </div>
 
             {/* Requirements */}
-            <div className="bg-surface-container-low p-6">
+            <div className="bg-surface-container-low p-4 sm:p-6">
               <h3 className="text-lg font-bold text-primary mb-4 uppercase">
                 Additional Requirements
               </h3>
@@ -245,7 +245,7 @@ function StandardQuoteContent() {
               </div>
             </div>
 
-            <div className="flex justify-between items-center pt-4">
+            <div className="flex flex-col sm:flex-row justify-between sm:items-center gap-4 pt-4">
               <Link
                 href="/products"
                 className="text-on-surface-variant hover:text-primary transition-colors flex items-center gap-2"
@@ -255,7 +255,7 @@ function StandardQuoteContent() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="bg-primary text-on-primary px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-primary-container transition-all flex items-center gap-2 disabled:opacity-50"
+                className="w-full sm:w-auto bg-primary text-on-primary px-8 py-4 font-bold uppercase tracking-widest text-sm hover:bg-primary-container transition-all flex items-center justify-center gap-2 disabled:opacity-50"
               >
                 {isSubmitting ? "Submitting..." : <>Submit Request <Send className="h-4 w-4" /></>}
               </button>
@@ -265,7 +265,7 @@ function StandardQuoteContent() {
 
         {/* Sidebar */}
         <div className="space-y-6">
-          <div className="p-8 bg-tertiary text-white">
+          <div className="p-6 sm:p-8 bg-tertiary text-white">
             <h4 className="font-headline text-xl font-bold mb-6">
               Global Precision Standards
             </h4>
@@ -290,7 +290,7 @@ function StandardQuoteContent() {
               Contact Support
             </h5>
             <div className="space-y-2">
-              <p className="text-lg font-bold font-headline text-primary">
+              <p className="text-base sm:text-lg font-bold font-headline text-primary break-all">
                 {CONTACT_INFO.email}
               </p>
               <p className="text-lg font-bold font-headline text-primary">

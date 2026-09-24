@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 import { Phone, Mail, MapPin, Send, CheckCircle } from "lucide-react";
 import { CONTACT_INFO } from "@/lib/constants";
 
@@ -51,13 +50,13 @@ export default function ContactPage() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="px-8 md:px-12 py-16 md:py-24 max-w-7xl mx-auto">
+      <section className="px-4 sm:px-6 md:px-12 py-16 md:py-24 max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
           <div className="md:col-span-8">
             <span className="technical-label text-secondary font-bold text-xs mb-4 block">
               Communication Protocol
             </span>
-            <h1 className="text-6xl md:text-8xl font-black text-primary leading-none tracking-tighter uppercase">
+            <h1 className="text-5xl sm:text-6xl md:text-8xl font-black text-primary leading-none tracking-tighter uppercase">
               Get In<br />
               Touch.
             </h1>
@@ -72,11 +71,11 @@ export default function ContactPage() {
       </section>
 
       {/* Quick Contact Cards */}
-      <section className="px-8 md:px-12 pb-16 max-w-7xl mx-auto">
+      <section className="px-4 sm:px-6 md:px-12 pb-16 max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-1">
           <a
             href={`tel:${CONTACT_INFO.phone}`}
-            className="bg-surface-container-lowest p-8 flex flex-col justify-between aspect-square md:aspect-auto min-h-[240px] hover:bg-primary-container group transition-colors duration-300"
+            className="bg-surface-container-lowest p-6 sm:p-8 flex flex-col justify-between aspect-square md:aspect-auto min-h-[240px] hover:bg-primary-container group transition-colors duration-300"
           >
             <Phone className="text-secondary text-4xl mb-6 group-hover:text-inverse-primary" />
             <div>
@@ -91,20 +90,20 @@ export default function ContactPage() {
 
           <a
             href={`mailto:${CONTACT_INFO.email}`}
-            className="bg-surface-container-high p-8 flex flex-col justify-between min-h-[240px] hover:bg-primary-container group transition-colors duration-300"
+            className="bg-surface-container-high p-6 sm:p-8 flex flex-col justify-between min-h-[240px] hover:bg-primary-container group transition-colors duration-300"
           >
             <Mail className="text-secondary text-4xl mb-6 group-hover:text-inverse-primary" />
             <div>
               <h3 className="text-xs uppercase tracking-[0.1em] font-bold text-on-surface-variant mb-2 group-hover:text-surface-variant">
                 Sales & Inquiries
               </h3>
-              <p className="text-2xl font-headline font-bold text-primary group-hover:text-white">
+              <p className="text-lg sm:text-2xl font-headline font-bold text-primary group-hover:text-white break-all">
                 {CONTACT_INFO.email}
               </p>
             </div>
           </a>
 
-          <div className="bg-surface-container-lowest p-8 flex flex-col justify-between min-h-[240px] hover:bg-primary-container group transition-colors duration-300">
+          <div className="bg-surface-container-lowest p-6 sm:p-8 flex flex-col justify-between min-h-[240px] hover:bg-primary-container group transition-colors duration-300">
             <MapPin className="text-secondary text-4xl mb-6 group-hover:text-inverse-primary" />
             <div>
               <h3 className="text-xs uppercase tracking-[0.1em] font-bold text-on-surface-variant mb-2 group-hover:text-surface-variant">
@@ -120,8 +119,8 @@ export default function ContactPage() {
       </section>
 
       {/* Contact Form & Map */}
-      <section className="px-8 md:px-12 py-16 bg-surface-container-low">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16">
+      <section className="px-4 sm:px-6 md:px-12 py-16 bg-surface-container-low">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
           {/* Form */}
           <div className="space-y-12">
             <div>
@@ -144,7 +143,7 @@ export default function ContactPage() {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-8">
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
                   <div className="space-y-2">
                     <label className="text-xs uppercase font-bold tracking-widest text-on-surface-variant">
                       Full Name
@@ -174,7 +173,7 @@ export default function ContactPage() {
                   </div>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
                   <div className="space-y-2">
                     <label className="text-xs uppercase font-bold tracking-widest text-on-surface-variant">
                       Email Address
@@ -256,7 +255,7 @@ export default function ContactPage() {
               </div>
             </div> */}
 
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div className="bg-surface-container-highest p-6">
                 <h5 className="text-[10px] uppercase font-bold tracking-[0.2em] text-outline mb-3">
                   Operating Hours
@@ -294,14 +293,14 @@ export default function ContactPage() {
 
       {/* Certifications */}
       <section className="py-12 border-t border-outline-variant/20">
-        <div className="max-w-7xl mx-auto px-8 flex flex-wrap justify-center md:justify-between items-center gap-12 opacity-40">
-          <span className="text-xl font-headline font-bold uppercase tracking-[0.3em]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap justify-center md:justify-between items-center gap-8 sm:gap-12 opacity-40">
+          <span className="text-base sm:text-xl font-headline font-bold uppercase tracking-[0.2em] sm:tracking-[0.3em] text-center">
             ISO 9001:2015
           </span>
-          <span className="text-xl font-headline font-bold uppercase tracking-[0.3em]">
+          <span className="text-base sm:text-xl font-headline font-bold uppercase tracking-[0.2em] sm:tracking-[0.3em] text-center">
             CE CERTIFIED
           </span>
-          <span className="text-xl font-headline font-bold uppercase tracking-[0.3em]">
+          <span className="text-base sm:text-xl font-headline font-bold uppercase tracking-[0.2em] sm:tracking-[0.3em] text-center">
             NIST TRACEABLE
           </span>
         </div>

@@ -52,7 +52,7 @@ export default function ProductGrid({ products, categories }: ProductGridProps) 
   return (
     <div>
       <div className="flex flex-col md:flex-row gap-4 mb-8">
-        <div className="flex-1 relative">
+        <div className="flex-1 min-w-0 relative">
           <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-outline" />
           <input
             type="text"
@@ -64,7 +64,7 @@ export default function ProductGrid({ products, categories }: ProductGridProps) 
         </div>
         <button
           onClick={() => setShowFilters(!showFilters)}
-          className="md:hidden flex items-center justify-center gap-2 px-4 py-3 bg-surface-container-lowest border border-outline-variant/30"
+          className="lg:hidden flex items-center justify-center gap-2 px-4 py-3 bg-surface-container-lowest border border-outline-variant/30"
         >
           <Filter className="h-4 w-4" />
           Filters
@@ -73,7 +73,7 @@ export default function ProductGrid({ products, categories }: ProductGridProps) 
 
       <div className="flex flex-col lg:flex-row gap-8">
         <aside
-          className={`lg:w-64 flex-shrink-0 ${
+          className={`w-full lg:w-64 flex-shrink-0 ${
             showFilters ? "block" : "hidden lg:block"
           }`}
         >
@@ -124,7 +124,7 @@ export default function ProductGrid({ products, categories }: ProductGridProps) 
           </div>
         </aside>
 
-        <div className="flex-1">
+        <div className="flex-1 min-w-0">
           <div className="flex justify-between items-end mb-6">
             <div>
               <p className="text-sm text-on-surface-variant">

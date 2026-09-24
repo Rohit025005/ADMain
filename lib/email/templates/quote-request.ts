@@ -10,7 +10,7 @@ export interface QuoteRequestData {
   customFields?: Record<string, string>;
 }
 
-// 🔒 Escape HTML to prevent injection
+//  Escape HTML to prevent injection
 function escapeHtml(str?: string | number): string {
   if (str === undefined || str === null) return "";
   return String(str)
@@ -34,7 +34,7 @@ export function getQuoteRequestEmailHtml(data: QuoteRequestData): string {
     customFields,
   } = data;
 
-  // ✅ sanitize + fallback properly
+  //  sanitize + fallback properly
   const safeName = escapeHtml(name);
   const safeEmail = escapeHtml(email);
   const safePhone = escapeHtml(phone?.trim()) || "Not specified";
@@ -46,7 +46,7 @@ export function getQuoteRequestEmailHtml(data: QuoteRequestData): string {
     escapeHtml(requirements?.trim()) ||
     "No additional requirements specified";
 
-  // ✅ Custom fields (sanitized)
+  //  Custom fields (sanitized)
   let customFieldsHtml = "";
   if (customFields && Object.keys(customFields).length > 0) {
     customFieldsHtml = `
@@ -72,7 +72,7 @@ export function getQuoteRequestEmailHtml(data: QuoteRequestData): string {
     `;
   }
 
-  // ✅ Consistent timestamp (India timezone)
+  //  Consistent timestamp (India timezone)
   const timestamp = new Date().toLocaleString("en-IN", {
     timeZone: "Asia/Kolkata",
   });

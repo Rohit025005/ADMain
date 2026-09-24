@@ -1,4 +1,5 @@
 import type { Product, ProductsData } from "@/types/product";
+import productsData from "@/data/products.json";
 
 export function generateWhatsAppUrl(
   number: string,
@@ -25,7 +26,7 @@ export function formatPhoneNumber(phone: string): string {
 }
 
 export function getProductsData(): ProductsData {
-  return require("@/data/products.json");
+  return productsData as ProductsData;
 }
 
 export function getAllProducts(): Product[] {

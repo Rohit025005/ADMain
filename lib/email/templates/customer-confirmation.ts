@@ -6,7 +6,7 @@ export interface CustomerConfirmationData {
   quoteType?: string;
 }
 
-// 🔒 escape user input
+//  escape user input
 function escapeHtml(str?: string | number): string {
   if (str === undefined || str === null) return "";
   return String(str)
@@ -22,7 +22,7 @@ export function getCustomerConfirmationHtml(
 ): string {
   const { name, email, product, quantity, quoteType } = data;
 
-  // ✅ sanitize + proper fallback
+  //  sanitize + proper fallback
   const safeName = escapeHtml(name);
   const safeEmail = escapeHtml(email);
   const safeProduct = escapeHtml(product?.trim()) || "Not specified";

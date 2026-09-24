@@ -73,7 +73,7 @@ export function FeaturedProductCard({
         className
       )}
     >
-      <div className="aspect-square bg-white flex items-center justify-center p-12 overflow-hidden relative">
+      <div className="aspect-square bg-white flex items-center justify-center p-4 sm:p-8 lg:p-12 overflow-hidden relative">
         <Image
           src={product.image}
           alt={product.name}
@@ -82,10 +82,10 @@ export function FeaturedProductCard({
           sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
         />
       </div>
-      <div className="p-8">
+      <div className="p-5 sm:p-8">
         <p className="technical-label text-outline mb-2">{product.category}</p>
         <h4 className="text-xl font-bold text-primary mb-4">{product.name}</h4>
-        <div className="flex justify-between items-center pt-6 border-t border-outline-variant/30">
+        <div className="flex justify-between items-center gap-4 pt-6 border-t border-outline-variant/30">
           <span className="text-xs font-bold text-secondary uppercase">
             {product.datasheet && (
               <span className="inline-flex items-center gap-1">

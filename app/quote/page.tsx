@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Package, Settings, ArrowRight } from "lucide-react";
+import { Package, ArrowRight } from "lucide-react";
 import { getProductsData } from "@/lib/products";
 import type { Metadata } from "next";
 
@@ -25,17 +25,17 @@ export default function QuotePage() {
 
       <div className="relative z-10">
         {/* Page Header */}
-        <section className="max-w-7xl mx-auto px-8 pt-12 pb-8 grid grid-cols-1 md:grid-cols-2 gap-12 items-end border-b border-outline-variant/20">
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 pt-8 sm:pt-12 pb-8 grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-end border-b border-outline-variant/20">
           <div>
-            <h1 className="font-headline text-5xl md:text-7xl font-bold text-primary tracking-tight leading-none mb-4">
+            <h1 className="font-headline text-4xl sm:text-5xl md:text-7xl font-bold text-primary tracking-tight leading-none mb-4">
               PRECISION<br />
               QUOTATION
             </h1>
             <p className="text-on-surface-variant max-w-md font-medium tracking-tight">
-              Submit your technical specifications and we'll follow up with next steps.
+              Submit your technical specifications and we&apos;ll follow up with next steps.
             </p>
           </div>
-          <div className="flex flex-col items-end gap-2 text-right">
+          <div className="flex flex-col items-start md:items-end gap-2 text-left md:text-right">
             <span className="technical-label text-xs tracking-[0.2em] text-secondary font-bold">
               SYSTEM STATUS: ACTIVE
             </span>
@@ -43,10 +43,10 @@ export default function QuotePage() {
         </section>
 
         {/* Quote Options */}
-        <section className="max-w-7xl mx-auto px-8 py-16">
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 py-12 sm:py-16">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {/* Standard Quote */}
-            <div className="p-8 bg-surface-container-lowest border border-outline-variant/20 hover:border-primary transition-colors">
+            <div className="p-6 sm:p-8 bg-surface-container-lowest border border-outline-variant/20 hover:border-primary transition-colors">
               <div className="w-12 h-12 bg-primary/10 flex items-center justify-center mb-6">
                 <Package className="text-primary h-6 w-6" />
               </div>
@@ -126,7 +126,7 @@ export default function QuotePage() {
         </section>
 
         {/* Product Quick Links */}
-        <section className="max-w-7xl mx-auto px-8 py-12 border-t border-outline-variant/20">
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8 py-12 border-t border-outline-variant/20">
           <h3 className="text-xs font-bold uppercase tracking-widest text-outline mb-6">
             Quick Product Selection
           </h3>

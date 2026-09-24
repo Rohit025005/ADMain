@@ -4,7 +4,7 @@ export interface ContactConfirmationData {
   inquiryType?: string;
 }
 
-// 🔒 escape HTML
+//  escape HTML
 function escapeHtml(str?: string | number): string {
   if (str === undefined || str === null) return "";
   return String(str)
@@ -20,7 +20,7 @@ export function getContactConfirmationHtml(
 ): string {
   const { name, email, inquiryType } = data;
 
-  // ✅ sanitize + fallback
+  //  sanitize + fallback
   const safeName = escapeHtml(name);
   const safeEmail = escapeHtml(email);
   const safeInquiryType = escapeHtml(inquiryType?.trim()) || "General";

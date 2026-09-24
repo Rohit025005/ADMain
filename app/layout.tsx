@@ -75,9 +75,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable}`}>
-      <body className="min-h-screen flex flex-col bg-surface text-on-surface antialiased overflow-x-hidden">
+      <body className="min-h-screen flex flex-col bg-surface text-on-surface antialiased">
         <Header />
-        <main className="flex-1 relative isolate">{children}</main>
+        <main className="flex-1 relative isolate min-w-0">{children}</main>
         <Footer />
         <WhatsAppFloat />
       </body>

@@ -20,13 +20,14 @@ export default function ProductsPage() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative min-h-[400px] flex items-center px-8 md:px-20 py-20 overflow-hidden">
+      <section className="relative min-h-[400px] flex items-center px-4 sm:px-6 md:px-20 py-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/products/banner101.png"
             alt="Precision Measurement Banner"
             fill
-            priority
+            preload
+            sizes="100vw"
             className="object-cover"
           />
         </div>
@@ -37,14 +38,14 @@ export default function ProductsPage() {
           <p className="technical-label text-secondary mb-2">
             Technical Catalog v4.0
           </p>
-          <h1 className="text-white text-5xl md:text-7xl font-bold tracking-tighter max-w-4xl leading-none">
+          <h1 className="text-white text-4xl sm:text-5xl md:text-7xl font-bold tracking-tighter max-w-4xl leading-none">
             PRECISION MEASUREMENT SOLUTIONS.
           </h1>
         </div>
       </section>
 
       {/* Products Grid */}
-      <section className="py-16 px-8 md:px-20">
+      <section className="py-12 sm:py-16 px-4 sm:px-6 md:px-20">
         <ProductGrid products={allProducts} categories={categories} />
       </section>
     </div>

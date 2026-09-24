@@ -5,6 +5,7 @@ import { FileText, Phone, Mail, ArrowRight } from "lucide-react";
 import { getProductBySlug, getRelatedProducts, getAllProducts } from "@/lib/products";
 import { CONTACT_INFO, WHATSAPP_CONFIG } from "@/lib/constants";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
+import ProductGallery from "@/components/product/ProductGallery";
 import type { Metadata } from "next";
 
 interface ProductPageProps {
@@ -52,7 +53,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
   const relatedProducts = getRelatedProducts(product, 3);
 
   return (
-    <div className="max-w-7xl mx-auto pt-12 px-4 sm:px-6 lg:px-8 pb-24">
+    <div className="max-w-7xl mx-auto pt-8 sm:pt-12 px-4 sm:px-6 lg:px-8 pb-16 sm:pb-24">
       <Breadcrumbs
         items={[
           { label: "Products", href: "/products" },
@@ -61,46 +62,21 @@ export default async function ProductPage({ params }: ProductPageProps) {
         ]}
       />
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
         {/* Product Gallery */}
-        <div className="lg:col-span-7 flex flex-col gap-6">
-          <div className="aspect-[4/3] bg-surface-container-low relative overflow-hidden">
-            <Image
-              src={product.image}
-              alt={product.name}
-              fill
-              className="object-contain"
-              priority
-            />
-            <div className="absolute top-6 left-6 bg-primary text-on-primary px-4 py-1 text-[10px] font-bold tracking-[0.2em] uppercase">
-              Precision Instrument
-            </div>
+        <div className="lg:col-span-7 min-w-0">
+          <ProductGallery
+            name={product.name}
+            image={product.image}
+            gallery={product.gallery}
+          />
           </div>
 
-          {product.gallery && product.gallery.length > 0 && (
-            <div className="grid grid-cols-4 gap-4">
-              {product.gallery.slice(0, 4).map((img, index) => (
-                <div
-                  key={index}
-                  className="aspect-square bg-surface-container-high overflow-hidden"
-                >
-                  <Image
-                    src={img}
-                    alt={`${product.name} view ${index + 1}`}
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-              ))}
-            </div>
-          )}
-        </div>
-
         {/* Product Info */}
-        <div className="lg:col-span-5 flex flex-col gap-8">
+        <div className="lg:col-span-5 min-w-0 flex flex-col gap-8">
           <div>
             <p className="technical-label text-secondary mb-2">{product.category}</p>
-            <h1 className="text-4xl md:text-5xl font-headline font-bold text-primary leading-[0.9] tracking-tighter mb-6">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl font-headline font-bold text-primary leading-[0.95] sm:leading-[0.9] tracking-tighter mb-6">
               {product.name}
             </h1>
             <p className="text-on-surface-variant text-sm leading-relaxed">
@@ -110,7 +86,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
           {/* Specs Table */}
           <div className="bg-surface-container-lowest border-l-4 border-primary">
-            <div className="bg-tertiary px-6 py-3">
+            <div className="bg-tertiary px-4 sm:px-6 py-3">
               <span className="text-[10px] font-black text-white tracking-[0.2em] uppercase">
                 Technical Specifications
               </span>
@@ -119,14 +95,14 @@ export default async function ProductPage({ params }: ProductPageProps) {
               {product.specs.slice(0, 6).map((spec, index) => (
                 <div
                   key={spec.label}
-                  className={`grid grid-cols-2 px-6 py-4 ${
+                  className={`grid grid-cols-1 sm:grid-cols-2 gap-1 sm:gap-4 px-4 sm:px-6 py-4 ${
                     index % 2 === 1 ? "bg-surface-container-low" : ""
                   }`}
                 >
                   <span className="text-[10px] font-bold text-outline uppercase tracking-wider">
                     {spec.label}
                   </span>
-                  <span className="text-sm font-headline font-semibold text-primary">
+                  <span className="text-sm font-headline font-semibold text-primary break-words min-w-0">
                     {spec.value}
                   </span>
                 </div>
@@ -185,10 +161,10 @@ export default async function ProductPage({ params }: ProductPageProps) {
             {product.specs.slice(6).map((spec) => (
               <div
                 key={spec.label}
-                className="bg-surface-container-low p-4 flex justify-between"
+                className="bg-surface-container-low p-4 flex flex-col sm:flex-row justify-between gap-2"
               >
                 <span className="text-xs text-outline uppercase">{spec.label}</span>
-                <span className="text-sm font-semibold text-primary">{spec.value}</span>
+                <span className="text-sm font-semibold text-primary break-words min-w-0">{spec.value}</span>
               </div>
             ))}
           </div>
@@ -198,13 +174,13 @@ export default async function ProductPage({ params }: ProductPageProps) {
       {/* Pipe Size Range */}
       {product.pipeRange && product.pipeRange.length > 0 && (
         <div className="mt-16">
-          <div className="flex items-center gap-4 mb-8">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-4 mb-8">
             <h2 className="text-2xl font-headline font-bold text-primary uppercase tracking-tighter">
               Pipe Size Selection Guide
             </h2>
             <div className="h-[2px] flex-grow bg-outline-variant/30" />
           </div>
-          <div className="overflow-x-auto">
+          <div className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
             <table className="w-full text-left border-collapse min-w-[600px]">
               <thead>
                 <tr className="bg-surface-container text-primary border-b border-outline-variant/20">
@@ -248,7 +224,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
           <h2 className="text-2xl font-headline font-bold text-primary uppercase tracking-tighter mb-8">
             Applications
           </h2>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-5 gap-4">
             {product.applications.map((app) => (
               <div
                 key={app}
@@ -275,13 +251,15 @@ export default async function ProductPage({ params }: ProductPageProps) {
               <Link
                 key={relProduct.id}
                 href={`/products/${relProduct.slug}`}
-                className="group bg-surface-container-low p-6 flex flex-col"
+                className="group bg-surface-container-low p-4 sm:p-6 flex flex-col"
               >
                 <div className="aspect-square bg-white mb-4 relative overflow-hidden">
                   <Image
                     src={relProduct.image}
                     alt={relProduct.name}
                     fill
+                    sizes="(max-width: 768px) 100vw, 33vw"
+                    className="object-contain"
                   />
                 </div>
                 <h3 className="text-lg font-bold text-primary group-hover:text-secondary transition-colors">

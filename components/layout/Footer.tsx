@@ -62,7 +62,7 @@ export default function Footer() {
               <li>
                 <a
                   href={`mailto:${CONTACT_INFO.email}`}
-                  className="text-tertiary-fixed-dim hover:text-white transition-colors"
+                  className="text-tertiary-fixed-dim hover:text-white transition-colors break-all"
                 >
                   {CONTACT_INFO.email}
                 </a>
@@ -82,11 +82,11 @@ export default function Footer() {
               Business Hours
             </h3>
             <ul className="space-y-2 text-sm text-tertiary-fixed-dim">
-              <li className="flex justify-between">
+              <li className="flex justify-between gap-4">
                 <span>Mon - Fri</span>
                 <span>{CONTACT_INFO.businessHours.weekdays}</span>
               </li>
-              <li className="flex justify-between">
+              <li className="flex justify-between gap-4">
                 <span>Sat - Sun</span>
                 <span className="text-secondary">{CONTACT_INFO.businessHours.weekends}</span>
               </li>
@@ -94,11 +94,11 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
           <p className="text-xs uppercase tracking-[0.05em] text-slate-400">
             &copy; {currentYear} {SITE_CONFIG.name}. Industrial Precision Guaranteed.
           </p>
-          <div className="flex gap-6">
+          <div className="flex flex-wrap justify-center gap-x-4 gap-y-2 sm:gap-6">
             <Link
               href="/privacy"
               className="text-xs uppercase tracking-[0.05em] text-slate-400 hover:text-white transition-colors"

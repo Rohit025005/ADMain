@@ -14,8 +14,8 @@
           "categorySlug": "turbine-flowmeter",
           "shortDescription": "Compact flow sensor with ±2% accuracy for clear liquids",
           "fullDescription": "Accurate Devices present AD 200 Series of Paddle Wheel Turbine Flowmeter, which is a combination of electromechanical pulse sensor generating frequency and signal proportional to the flow.",
-          "image": "/images/products/turbine-ad200.jpg",
-          "gallery": [],
+          "image": "/images/products/ad200/AD200-4.png",
+          "gallery": ["/images/products/ad200/AD200-2.png","/images/products/ad200/AD200-3.png"],
           "specs": [
             { "label": "Flow Range", "value": "0.2 - 1260 m³/hr" },
             { "label": "Flow Velocity", "value": "0.5 - 5 m/sec" },
@@ -107,7 +107,8 @@
           "categorySlug": "turbine-flowmeter",
           "shortDescription": "Advanced turbine meter with ±1% accuracy and RS485 communication",
           "fullDescription": "AD 300 Series offers higher accuracy (±1% FSD) with advanced communication options including RS232 and RS485 for integration with PLC and SCADA systems.",
-          "image": "/images/products/turbine-flowmeter.png",
+          "image": "/images/products/ad300/AD300-1.png",
+          "gallery":["/images/products/ad300/AD300 with pp & SS Sensor.png","/images/products/ad300/AD300 with low flow sensor.png","/images/products/ad300/AD300 Panel Mount Model with SS Sensor and 40 NB Welded Flange Tee.jpg"],
           "specs": [
             { "label": "Flow Range", "value": "0.2 - 1260 m³/hr" },
             { "label": "Accuracy", "value": "±1% FSD" },
@@ -140,7 +141,7 @@
           "categorySlug": "electromagnetic-flowmeter",
           "shortDescription": "Electromagnetic flowmeter for conductive liquids",
           "fullDescription": " Electromagnetic Flowmeter suitable for wide range of pressure and temperature and different applications in water treatment and measurement. Effective velocity 0.3 to 12 m/sec.",
-          "image": "/images/products/electromagnetic.jpg",
+          "image": "/images/products/electro/ADMAG-2.png",
           "specs": [
             { "label": "Flow Range", "value": "0.3 to 12 m/sec" },
             { "label": "Line Size", "value": "15mm to 300mm" },
@@ -182,7 +183,7 @@
           "categorySlug": "positive-displacement-meter",
           "shortDescription": "High accuracy volumetric meter for petroleum products",
           "fullDescription": "Positive Displacement Oval Gear Sensor with a pair of oval gear rotors. Fixed volume liquid is displaced with each rotation. Suitable for clear liquids including petroleum products.",
-          "image": "/images/products/pd-meter.jpg",
+          "image": "/images/products/oval gear/oval1.png",
           "specs": [
             { "label": "Sensor Enclosure", "value": "Aluminium Anodised / SS316 (Optional)" },
             { "label": "Gears", "value": "Aluminium Anodised / SS 316" },
@@ -230,7 +231,7 @@
           "categorySlug": "low-flow-sensor",
           "shortDescription": "Precision measurement for very small flow quantities",
           "fullDescription": "Precision low flow sensor for clear liquids. Suitable for dosing, batching and vending applications where very small flow quantities need to be measured accurately.",
-          "image": "/images/products/low-flow.jpg",
+          "image": "/images/products/oval gear/oval1.png",
           "specs": [
             { "label": "Suitable For", "value": "Clear liquids" },
             { "label": "Max Temperature", "value": "60°C" },
@@ -266,7 +267,8 @@
           "categorySlug": "conductivity-meter",
           "shortDescription": "Economical conductivity meter for basic applications",
           "fullDescription": "CT 100 offers reliable conductivity measurement with basic features for water treatment applications.",
-          "image": "/images/products/conductivity.jpg",
+          "image": "/images/products/conductivity/con1.png",
+          "gallery":["/images/products/conductivity/Conductivity sensor.png","/images/products/conductivity/Conductivity Sensor22.jpg"],
           "specs": [
             { "label": "Model", "value": "CT 100" },
             { "label": "Accuracy", "value": "±1% Full Scale" },
@@ -289,7 +291,7 @@
           "categorySlug": "conductivity-meter",
           "shortDescription": "Advanced conductivity meter with relay outputs",
           "fullDescription": "CT 200 features relay outputs for control applications and enhanced measurement accuracy.",
-          "image": "/images/products/conductivity.jpg",
+          "image": "/images/products/conductivity/Conductivity Meter 4.jpg",
           "specs": [
             { "label": "Model", "value": "CT 200" },
             { "label": "Accuracy", "value": "±1% Full Scale" },
@@ -313,7 +315,7 @@
           "categorySlug": "conductivity-meter",
           "shortDescription": "Industrial-grade conductivity meter with full communication",
           "fullDescription": "CT 300 offers the most comprehensive features including 4-20mA output, RS232, RS485 communication for integration with industrial control systems.",
-          "image": "/images/products/conductivity.jpg",
+          "image": "/images/products/conductivity/Conductivity Meter 4.jpg",
           "specs": [
             { "label": "Model", "value": "CT 300" },
             { "label": "Accuracy", "value": "±1% Full Scale" },
@@ -351,7 +353,7 @@
           "categorySlug": "ph-meter",
           "shortDescription": "Economical pH meter for basic applications",
           "fullDescription": "PH 100 offers reliable pH measurement with basic features for water treatment applications.",
-          "image": "/images/products/ph-meter.jpg",
+          "image": "/images/products/conductivity/Conductivity Meter 4.jpg",
           "specs": [
             { "label": "Model", "value": "PH 100" },
             { "label": "Range", "value": "00.00 – 14.00 pH" },
@@ -372,7 +374,7 @@
           "categorySlug": "ph-meter",
           "shortDescription": "pH meter with relay control outputs",
           "fullDescription": "PH 200 features relay outputs for control applications and temperature compensation.",
-          "image": "/images/products/ph-meter.jpg",
+          "image": "/images/products/conductivity/Conductivity Meter 4.jpg",
           "specs": [
             { "label": "Model", "value": "PH 200" },
             { "label": "Range", "value": "00.00 – 14.00 pH" },
@@ -395,7 +397,7 @@
           "categorySlug": "ph-meter",
           "shortDescription": "Industrial-grade pH meter with full communication",
           "fullDescription": "PH 300 offers comprehensive features including 4-20mA output, RS232, RS485 communication for industrial integration.",
-          "image": "/images/products/ph-meter.jpg",
+          "image": "/images/products/conductivity/Conductivity Meter 4.jpg",
           "specs": [
             { "label": "Model", "value": "PH 300" },
             { "label": "Range", "value": "00.00 – 14.00 pH" },
