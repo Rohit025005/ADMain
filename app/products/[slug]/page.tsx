@@ -251,7 +251,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
               <Link
                 key={relProduct.id}
                 href={`/products/${relProduct.slug}`}
-                className="group bg-surface-container-low p-4 sm:p-6 flex flex-col"
+                className="group bg-white p-4 sm:p-6 flex flex-col"
               >
                 <div className="aspect-square bg-white mb-4 relative overflow-hidden">
                   <Image

@@ -15,7 +15,7 @@ export default function ContactPage() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsSubmitting(true);
 
@@ -50,7 +50,7 @@ export default function ContactPage() {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="px-4 sm:px-6 md:px-12 py-16 md:py-24 max-w-7xl mx-auto">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
           <div className="md:col-span-8">
             <span className="technical-label text-secondary font-bold text-xs mb-4 block">
@@ -71,7 +71,7 @@ export default function ContactPage() {
       </section>
 
       {/* Quick Contact Cards */}
-      <section className="px-4 sm:px-6 md:px-12 pb-16 max-w-7xl mx-auto">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-1">
           <a
             href={`tel:${CONTACT_INFO.phone}`}
@@ -119,15 +119,15 @@ export default function ContactPage() {
       </section>
 
       {/* Contact Form & Map */}
-      <section className="px-4 sm:px-6 md:px-12 py-16 bg-surface-container-low">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
+      <section className="py-16 bg-surface-container-low">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16">
           {/* Form */}
           <div className="space-y-12">
-            <div>
+            <div className="text-center">
               <h2 className="text-3xl font-headline font-bold uppercase tracking-tight text-primary mb-4">
                 Submit Inquiry
               </h2>
-              <div className="h-1 w-24 bg-secondary" />
+              <div className="h-1 w-24 bg-secondary mx-auto" />
             </div>
 
             {isSubmitted ? (
@@ -137,8 +137,7 @@ export default function ContactPage() {
                   Thank You!
                 </h3>
                 <p className="text-on-surface-variant">
-                  Your inquiry has been submitted. Our team will respond within{" "}
-                  {CONTACT_INFO.responseTime}.
+                  Your inquiry has been submitted. We’ll be in touch soon.
                 </p>
               </div>
             ) : (
@@ -293,7 +292,7 @@ export default function ContactPage() {
 
       {/* Certifications */}
       <section className="py-12 border-t border-outline-variant/20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap justify-center md:justify-between items-center gap-8 sm:gap-12 opacity-40">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-center md:justify-between items-center gap-8 sm:gap-12 opacity-40">
           <span className="text-base sm:text-xl font-headline font-bold uppercase tracking-[0.2em] sm:tracking-[0.3em] text-center">
             ISO 9001:2015
           </span>

@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
-const PRODUCTION_ORIGIN = "https://www.accuratedevices.co.in";
+const PRODUCTION_ORIGIN = "https://accuratedevices.co.in";
 
 const SECURITY_HEADERS = {
   "X-Content-Type-Options": "nosniff",

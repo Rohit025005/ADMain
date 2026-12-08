@@ -17,7 +17,7 @@ export default function ThankYouPage() {
           Thank You!
         </h1>
         <p className="text-on-surface-variant mb-8 leading-relaxed">
-          Your inquiry has been submitted successfully.
+          Your inquiry has been submitted. We’ll be in touch soon.
         </p>
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <Link

@@ -23,8 +23,6 @@ export default function HomePage() {
   {/*  BACKGROUND IMAGE */}
   <div className="absolute inset-0 z-0">
     <Image
-      // src="public\images\products\hero-banner.png"
-      // src="/images/products/banner101.png"  //  put your banner here
       src="/images/products/home page banner.png"  //  put your banner here
       alt="Industrial Landscape"
       fill
@@ -135,36 +133,36 @@ export default function HomePage() {
       {/* Product Categories */}
      {/* Product Categories */}
  <section className="py-16 sm:py-20 px-4 sm:px-6 md:px-20 bg-surface-container-low">
-  <div className="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-3 h-auto md:h-[420px]">
+  <div className="grid grid-cols-1 md:grid-cols-4 md:grid-rows-[2.2fr_1fr] gap-4 md:gap-3 h-auto md:h-[480px]">
 
     {/* BIG CARD */}
     <div className="aspect-[4/3] md:col-span-2 md:row-span-2 md:aspect-auto relative group overflow-hidden">
-  <Image
-    src="/images/products/banner101.png"
-    alt="Electromagnetic Flowmeter"
-    fill
-    className="object-cover group-hover:scale-105 transition-transform duration-700"
-    sizes="(max-width: 768px) 100vw, 50vw"
-  />
-  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent z-10" />
-  <div className="absolute inset-x-0 bottom-0 p-4 sm:p-6 z-20">
-    <span className="inline-block bg-secondary text-white text-[10px] font-bold uppercase tracking-widest px-2 py-1 mb-3">
-      Flagship Series
-    </span>
-    <h3 className="text-white text-2xl font-bold mb-1 leading-tight">
-      Electromagnetic Flowmeters
-    </h3>
-    <p className="text-white/70 text-sm mb-4">
-      Precision measurement for conductive liquids.
-    </p>
-    <Link
-      href="/products/electromagnetic-flowmeter"
-      className="inline-block bg-secondary text-white px-4 py-1.5 text-xs font-semibold uppercase tracking-widest hover:bg-secondary/90 transition-colors"
-    >
-      Explore Series
-    </Link>
-  </div>
-</div>
+      <Image
+        src="/images/products/banner101.png"
+        alt="Electromagnetic Flowmeter"
+        fill
+        className="object-cover group-hover:scale-105 transition-transform duration-700"
+        sizes="(max-width: 768px) 100vw, 50vw"
+      />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent z-10" />
+      <div className="absolute inset-x-0 bottom-0 p-4 sm:p-6 z-20">
+        <span className="inline-block bg-secondary text-white text-[10px] font-bold uppercase tracking-widest px-2 py-1 mb-3">
+          Flagship Series
+        </span>
+        <h3 className="text-white text-2xl font-bold mb-1 leading-tight">
+          Electromagnetic Flowmeters
+        </h3>
+        <p className="text-white/70 text-sm mb-4">
+          Precision measurement for conductive liquids.
+        </p>
+        <Link
+          href="/products/electromagnetic-flowmeter"
+          className="inline-block bg-secondary text-white px-4 py-1.5 text-xs font-semibold uppercase tracking-widest hover:bg-secondary/90 transition-colors"
+        >
+          Explore Series
+        </Link>
+      </div>
+    </div>
 
     {/* TOP RIGHT */}
     <div className="aspect-[4/3] md:col-span-2 md:aspect-auto relative group overflow-hidden">
@@ -175,7 +173,7 @@ export default function HomePage() {
         className="object-cover group-hover:scale-105 transition-transform duration-700"
         sizes="(max-width: 768px) 100vw, 50vw"
       />
-      <div className="absolute inset-0 bg-linear-to-t from-black/75 via-black/10 to-transparent z-10" />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent z-10" />
       <div className="absolute inset-x-0 bottom-0 p-4 sm:p-6 z-20">
         <p className="text-white/60 text-xs uppercase tracking-widest mb-1">Mechanical</p>
         <h3 className="text-white text-lg font-bold leading-tight">
@@ -188,7 +186,7 @@ export default function HomePage() {
     </div>
 
     {/* BOTTOM LEFT */}
-    <div className="md:col-span-1 bg-white p-6 flex flex-col justify-between border border-surface-container">
+    <div className="md:col-span-1 bg-white p-4 md:p-5 flex flex-col justify-between border border-surface-container">
       <p className="text-xs text-on-surface-variant uppercase tracking-widest">Analytical</p>
       <div>
         <h3 className="text-primary font-bold text-sm mb-1">pH & Conductivity</h3>
@@ -199,7 +197,7 @@ export default function HomePage() {
     </div>
 
     {/* BOTTOM RIGHT */}
-    <div className="md:col-span-1 bg-primary p-6 flex flex-col justify-between">
+    <div className="md:col-span-1 bg-primary p-4 md:p-5 flex flex-col justify-between">
       <p className="text-white/50 text-xs uppercase tracking-widest">Level</p>
       <div>
         <h3 className="text-white font-bold text-sm mb-1">Level Sensors</h3>
@@ -278,7 +276,6 @@ export default function HomePage() {
       <span className="absolute -bottom-px -right-px w-4 h-4 border-b-2 border-r-2 border-secondary" />
 
       <p className="technical-label text-[10px] text-secondary mb-3 tracking-widest">
-        CUSTOM ENGINEERING
       </p>
       <h3 className="text-3xl font-bold mb-6 tracking-tight leading-tight">
         Need a Solution Built to Spec?

@@ -13,11 +13,11 @@ export default function ProductCard({ product, className }: ProductCardProps) {
   return (
     <div
       className={cn(
-        "group bg-surface-container-lowest flex flex-col hover:bg-surface-container transition-colors duration-300",
+        "group bg-white flex flex-col hover:bg-surface-container transition-colors duration-300",
         className
       )}
     >
-      <div className="aspect-square bg-surface-container-low mb-6 relative overflow-hidden">
+      <div className="aspect-square bg-white mb-6 relative overflow-hidden">
         <Image
             src={product.image}
             alt={product.name}
@@ -69,7 +69,7 @@ export function FeaturedProductCard({
   return (
     <div
       className={cn(
-        "bg-surface-container-low flex flex-col group",
+        "bg-white flex flex-col group",
         className
       )}
     >

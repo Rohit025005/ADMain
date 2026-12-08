@@ -8,6 +8,7 @@ import { getProductBySlug } from "@/lib/products";
 import { CONTACT_INFO, WHATSAPP_CONFIG } from "@/lib/constants";
 import Breadcrumbs from "@/components/ui/Breadcrumbs";
 import { Suspense } from "react";
+import type { SubmitEvent } from "react";
 
 function CustomQuoteContent() {
   const searchParams = useSearchParams();
@@ -32,7 +33,7 @@ function CustomQuoteContent() {
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [error, setError] = useState("");
 
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = async (e: SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsSubmitting(true);
     setError("");
@@ -436,7 +437,7 @@ function CustomQuoteContent() {
         <div className="space-y-6">
           <div className="p-6 sm:p-8 bg-tertiary text-white">
             <h4 className="font-headline text-xl font-bold mb-6">
-              Custom Engineering
+              
             </h4>
             <ul className="space-y-4 text-sm">
               <li className="flex items-start gap-3">
